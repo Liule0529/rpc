@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/server.dir/Kserver.cc.o CMakeFiles/server.dir/__/user.pb.cc.o -o /home/liule/linux代码/Krpc-main/bin/server  ../../src/libkrpc_core.a /usr/lib/x86_64-linux-gnu/libprotobuf.so -lpthread -lzookeeper_mt -lmuduo_net -lmuduo_base -lglog -lrt -lprotobuf 
