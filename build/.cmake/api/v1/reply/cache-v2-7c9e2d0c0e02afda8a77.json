@@ -55,7 +55,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "/home/liule/linux\u4ee3\u7801/Krpc-main/build"
+			"value" : "/home/liule/linux_code/Krpc-main/build"
 		},
 		{
 			"name" : "CMAKE_CACHE_MAJOR_VERSION",
@@ -543,7 +543,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "/home/liule/linux\u4ee3\u7801/Krpc-main/build/CMakeFiles/pkgRedirects"
+			"value" : "/home/liule/linux_code/Krpc-main/build/CMakeFiles/pkgRedirects"
 		},
 		{
 			"name" : "CMAKE_GENERATOR",
@@ -615,7 +615,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "/home/liule/linux\u4ee3\u7801/Krpc-main"
+			"value" : "/home/liule/linux_code/Krpc-main"
 		},
 		{
 			"name" : "CMAKE_INSTALL_PREFIX",
@@ -1179,7 +1179,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "/home/liule/linux\u4ee3\u7801/Krpc-main/build"
+			"value" : "/home/liule/linux_code/Krpc-main/build"
 		},
 		{
 			"name" : "Krpc_IS_TOP_LEVEL",
@@ -1203,7 +1203,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "/home/liule/linux\u4ee3\u7801/Krpc-main"
+			"value" : "/home/liule/linux_code/Krpc-main"
 		},
 		{
 			"name" : "Protobuf_INCLUDE_DIR",

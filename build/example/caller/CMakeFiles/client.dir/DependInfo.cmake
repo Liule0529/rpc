@@ -8,8 +8,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/liule/linux代码/Krpc-main/example/caller/Kclient.cc" "example/caller/CMakeFiles/client.dir/Kclient.cc.o" "gcc" "example/caller/CMakeFiles/client.dir/Kclient.cc.o.d"
-  "/home/liule/linux代码/Krpc-main/example/user.pb.cc" "example/caller/CMakeFiles/client.dir/__/user.pb.cc.o" "gcc" "example/caller/CMakeFiles/client.dir/__/user.pb.cc.o.d"
+  "/home/liule/linux_code/Krpc-main/example/caller/Kclient.cc" "example/caller/CMakeFiles/client.dir/Kclient.cc.o" "gcc" "example/caller/CMakeFiles/client.dir/Kclient.cc.o.d"
+  "/home/liule/linux_code/Krpc-main/example/user.pb.cc" "example/caller/CMakeFiles/client.dir/__/user.pb.cc.o" "gcc" "example/caller/CMakeFiles/client.dir/__/user.pb.cc.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

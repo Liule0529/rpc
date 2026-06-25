@@ -1,7 +1,7 @@
 src/CMakeFiles/krpc_core.dir/KrpcConnectPool.cc.o: \
- /home/liule/linux代码/Krpc-main/src/KrpcConnectPool.cc \
+ /home/liule/linux_code/Krpc-main/src/KrpcConnectPool.cc \
  /usr/include/stdc-predef.h \
- /home/liule/linux代码/Krpc-main/src/include/KrpcConnectPool.h \
+ /home/liule/linux_code/Krpc-main/src/include/KrpcConnectPool.h \
  /usr/include/c++/13/string /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -161,7 +161,7 @@ src/CMakeFiles/krpc_core.dir/KrpcConnectPool.cc.o: \
  /usr/include/c++/13/ext/concurrence.h \
  /usr/include/c++/13/bits/shared_ptr_atomic.h \
  /usr/include/c++/13/backward/auto_ptr.h \
- /home/liule/linux代码/Krpc-main/src/include/LockFreeQueue.h \
+ /home/liule/linux_code/Krpc-main/src/include/LockFreeQueue.h \
  /usr/include/c++/13/vector /usr/include/c++/13/bits/stl_vector.h \
  /usr/include/c++/13/bits/stl_bvector.h \
  /usr/include/c++/13/bits/vector.tcc /usr/include/c++/13/stdexcept \
@@ -183,7 +183,7 @@ src/CMakeFiles/krpc_core.dir/KrpcConnectPool.cc.o: \
  /usr/include/x86_64-linux-gnu/bits/types/struct_osockaddr.h \
  /usr/include/arpa/inet.h /usr/include/netinet/in.h \
  /usr/include/x86_64-linux-gnu/bits/in.h \
- /home/liule/linux代码/Krpc-main/src/include/KrpcLogger.h \
+ /home/liule/linux_code/Krpc-main/src/include/KrpcLogger.h \
  /usr/include/glog/logging.h /usr/include/c++/13/chrono \
  /usr/include/c++/13/cstddef /usr/include/c++/13/cstring \
  /usr/include/string.h /usr/include/strings.h /usr/include/c++/13/ostream \

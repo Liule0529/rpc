@@ -1,7 +1,7 @@
 src/CMakeFiles/krpc_core.dir/Krpccontroller.cc.o: \
- /home/liule/linux代码/Krpc-main/src/Krpccontroller.cc \
+ /home/liule/linux_code/Krpc-main/src/Krpccontroller.cc \
  /usr/include/stdc-predef.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpccontroller.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpccontroller.h \
  /usr/include/google/protobuf/service.h /usr/include/c++/13/string \
  /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \

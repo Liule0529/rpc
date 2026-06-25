@@ -1,8 +1,8 @@
 src/CMakeFiles/krpc_core.dir/Krpcapplication.cc.o: \
- /home/liule/linux代码/Krpc-main/src/Krpcapplication.cc \
+ /home/liule/linux_code/Krpc-main/src/Krpcapplication.cc \
  /usr/include/stdc-predef.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpcapplication.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpcconfig.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpcapplication.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpcconfig.h \
  /usr/include/c++/13/unordered_map \
  /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
@@ -120,7 +120,7 @@ src/CMakeFiles/krpc_core.dir/Krpcapplication.cc.o: \
  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
  /usr/include/c++/13/bits/charconv.h \
  /usr/include/c++/13/bits/basic_string.tcc \
- /home/liule/linux代码/Krpc-main/src/include/Krpcchannel.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpcchannel.h \
  /usr/include/google/protobuf/service.h \
  /usr/include/google/protobuf/stubs/callback.h \
  /usr/include/google/protobuf/stubs/macros.h \
@@ -205,8 +205,8 @@ src/CMakeFiles/krpc_core.dir/Krpcapplication.cc.o: \
  /usr/include/x86_64-linux-gnu/bits/getopt_core.h \
  /usr/include/x86_64-linux-gnu/bits/unistd_ext.h \
  /usr/include/linux/close_range.h \
- /home/liule/linux代码/Krpc-main/src/include/ServiceDiscovery.h \
- /home/liule/linux代码/Krpc-main/src/include/zookeeperutil.h \
+ /home/liule/linux_code/Krpc-main/src/include/ServiceDiscovery.h \
+ /home/liule/linux_code/Krpc-main/src/include/zookeeperutil.h \
  /usr/include/semaphore.h /usr/include/x86_64-linux-gnu/bits/semaphore.h \
  /usr/include/zookeeper/zookeeper.h \
  /usr/include/x86_64-linux-gnu/sys/socket.h \
@@ -229,7 +229,7 @@ src/CMakeFiles/krpc_core.dir/Krpcapplication.cc.o: \
  /usr/include/zookeeper/zookeeper_version.h \
  /usr/include/zookeeper/recordio.h \
  /usr/include/zookeeper/zookeeper.jute.h \
- /home/liule/linux代码/Krpc-main/src/include/ConsistentHash.h \
+ /home/liule/linux_code/Krpc-main/src/include/ConsistentHash.h \
  /usr/include/c++/13/shared_mutex /usr/include/c++/13/bits/chrono.h \
  /usr/include/c++/13/ratio /usr/include/c++/13/ctime \
  /usr/include/c++/13/bits/parse_numbers.h \
@@ -248,4 +248,4 @@ src/CMakeFiles/krpc_core.dir/Krpcapplication.cc.o: \
  /usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h \
  /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
  /usr/include/c++/13/mutex /usr/include/c++/13/bits/unique_lock.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpccontroller.h
+ /home/liule/linux_code/Krpc-main/src/include/Krpccontroller.h

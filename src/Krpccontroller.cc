@@ -1,45 +1,49 @@
 #include "Krpccontroller.h"
 
-// 构造函数，初始化控制器状态
+// 构造函数：初始化为"未失败"状态
 Krpccontroller::Krpccontroller() {
-    m_failed = false;  // 初始状态为未失败
-    m_errText = "";    // 错误信息初始为空
+    m_failed = false;   // 初始：没有失败
+    m_errText = "";     // 初始：没有错误信息
 }
 
-// 重置控制器状态，将失败标志和错误信息清空
+// 重置控制器：清空失败状态和错误信息
+// ★ 每次 RPC 调用前都应该调用此方法
 void Krpccontroller::Reset() {
-    m_failed = false;  // 重置失败标志
-    m_errText = "";    // 清空错误信息
+    m_failed = false;
+    m_errText = "";
 }
 
-// 判断当前RPC调用是否失败
+// 判断调用是否失败
 bool Krpccontroller::Failed() const {
-    return m_failed;  // 返回失败标志
+    return m_failed;
 }
 
-// 获取错误信息
+// 获取错误描述文本
 std::string Krpccontroller::ErrorText() const {
-    return m_errText;  // 返回错误信息
+    return m_errText;
 }
 
-// 设置RPC调用失败，并记录失败原因
+// 标记调用失败，并记录原因
 void Krpccontroller::SetFailed(const std::string &reason) {
-    m_failed = true;   // 设置失败标志
-    m_errText = reason; // 记录失败原因
+    m_failed = true;      // 标记失败
+    m_errText = reason;   // 记录原因（如 "connect error"、"protobuf parse error"）
 }
 
-// 以下功能未实现，是RPC服务端提供的取消功能
-// 开始取消RPC调用（未实现）
+// ----- 以下功能为 protobuf RpcController 接口要求，目前未实现 -----
+
+// 发起取消调用（预留接口）
 void Krpccontroller::StartCancel() {
-    // 目前为空，未实现具体功能
+    // 未实现。如果要实现，可以用 atomic<bool> 设置取消标志，
+    // 然后在 KrpcChannel::CallMethod 中检查这个标志来中断连接。
 }
 
-// 判断RPC调用是否被取消（未实现）
+// 判断是否已被取消
 bool Krpccontroller::IsCanceled() const {
-    return false;  // 默认返回false，表示未被取消
+    return false;  // 当前永远返回 false（取消功能未实现）
 }
 
-// 注册取消回调函数（未实现）
+// 注册取消时的回调函数（预留接口）
 void Krpccontroller::NotifyOnCancel(google::protobuf::Closure* callback) {
-    // 目前为空，未实现具体功能
+    // 未实现。如果要实现，可以保存 callback，
+    // 在 StartCancel 被调用后执行 callback->Run()。
 }

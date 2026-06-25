@@ -20,15 +20,15 @@
 #endif
 
 #include <google/protobuf/port_undef.inc>
-#include <google/protobuf/io/coded_stream.h>
 #include <google/protobuf/arena.h>
 #include <google/protobuf/arenastring.h>
-#include <google/protobuf/generated_message_util.h>
-#include <google/protobuf/metadata_lite.h>
+#include <google/protobuf/extension_set.h> // IWYU pragma: export
 #include <google/protobuf/generated_message_reflection.h>
+#include <google/protobuf/generated_message_util.h>
+#include <google/protobuf/io/coded_stream.h>
 #include <google/protobuf/message.h>
-#include <google/protobuf/repeated_field.h>  // IWYU pragma: export
-#include <google/protobuf/extension_set.h>  // IWYU pragma: export
+#include <google/protobuf/metadata_lite.h>
+#include <google/protobuf/repeated_field.h> // IWYU pragma: export
 #include <google/protobuf/service.h>
 #include <google/protobuf/unknown_field_set.h>
 // @@protoc_insertion_point(includes)
@@ -37,14 +37,15 @@
 PROTOBUF_NAMESPACE_OPEN
 namespace internal {
 class AnyMetadata;
-}  // namespace internal
+} // namespace internal
 PROTOBUF_NAMESPACE_CLOSE
 
 // Internal implementation detail -- do not use these members.
 struct TableStruct_user_2eproto {
   static const uint32_t offsets[];
 };
-extern const ::PROTOBUF_NAMESPACE_ID::internal::DescriptorTable descriptor_table_user_2eproto;
+extern const ::PROTOBUF_NAMESPACE_ID::internal::DescriptorTable
+    descriptor_table_user_2eproto;
 namespace Kuser {
 class LoginRequest;
 struct LoginRequestDefaultTypeInternal;
@@ -61,41 +62,54 @@ extern RegisterResponseDefaultTypeInternal _RegisterResponse_default_instance_;
 class ResultCode;
 struct ResultCodeDefaultTypeInternal;
 extern ResultCodeDefaultTypeInternal _ResultCode_default_instance_;
-}  // namespace Kuser
+} // namespace Kuser
 PROTOBUF_NAMESPACE_OPEN
-template<> ::Kuser::LoginRequest* Arena::CreateMaybeMessage<::Kuser::LoginRequest>(Arena*);
-template<> ::Kuser::LoginResponse* Arena::CreateMaybeMessage<::Kuser::LoginResponse>(Arena*);
-template<> ::Kuser::RegisterRequest* Arena::CreateMaybeMessage<::Kuser::RegisterRequest>(Arena*);
-template<> ::Kuser::RegisterResponse* Arena::CreateMaybeMessage<::Kuser::RegisterResponse>(Arena*);
-template<> ::Kuser::ResultCode* Arena::CreateMaybeMessage<::Kuser::ResultCode>(Arena*);
+template <>
+::Kuser::LoginRequest *
+Arena::CreateMaybeMessage<::Kuser::LoginRequest>(Arena *);
+template <>
+::Kuser::LoginResponse *
+Arena::CreateMaybeMessage<::Kuser::LoginResponse>(Arena *);
+template <>
+::Kuser::RegisterRequest *
+Arena::CreateMaybeMessage<::Kuser::RegisterRequest>(Arena *);
+template <>
+::Kuser::RegisterResponse *
+Arena::CreateMaybeMessage<::Kuser::RegisterResponse>(Arena *);
+template <>
+::Kuser::ResultCode *Arena::CreateMaybeMessage<::Kuser::ResultCode>(Arena *);
 PROTOBUF_NAMESPACE_CLOSE
 namespace Kuser {
 
 // ===================================================================
 
-class ResultCode final :
-    public ::PROTOBUF_NAMESPACE_ID::Message /* @@protoc_insertion_point(class_definition:Kuser.ResultCode) */ {
- public:
+class ResultCode final
+    : public ::PROTOBUF_NAMESPACE_ID::
+          Message /* @@protoc_insertion_point(class_definition:Kuser.ResultCode)
+                   */
+{
+public:
   inline ResultCode() : ResultCode(nullptr) {}
   ~ResultCode() override;
-  explicit PROTOBUF_CONSTEXPR ResultCode(::PROTOBUF_NAMESPACE_ID::internal::ConstantInitialized);
+  explicit PROTOBUF_CONSTEXPR
+      ResultCode(::PROTOBUF_NAMESPACE_ID::internal::ConstantInitialized);
 
-  ResultCode(const ResultCode& from);
-  ResultCode(ResultCode&& from) noexcept
-    : ResultCode() {
+  ResultCode(const ResultCode &from);
+  ResultCode(ResultCode &&from) noexcept : ResultCode() {
     *this = ::std::move(from);
   }
 
-  inline ResultCode& operator=(const ResultCode& from) {
+  inline ResultCode &operator=(const ResultCode &from) {
     CopyFrom(from);
     return *this;
   }
-  inline ResultCode& operator=(ResultCode&& from) noexcept {
-    if (this == &from) return *this;
+  inline ResultCode &operator=(ResultCode &&from) noexcept {
+    if (this == &from)
+      return *this;
     if (GetOwningArena() == from.GetOwningArena()
-  #ifdef PROTOBUF_FORCE_COPY_IN_MOVE
+#ifdef PROTOBUF_FORCE_COPY_IN_MOVE
         && GetOwningArena() != nullptr
-  #endif  // !PROTOBUF_FORCE_COPY_IN_MOVE
+#endif // !PROTOBUF_FORCE_COPY_IN_MOVE
     ) {
       InternalSwap(&from);
     } else {
@@ -104,88 +118,91 @@ class ResultCode final :
     return *this;
   }
 
-  static const ::PROTOBUF_NAMESPACE_ID::Descriptor* descriptor() {
+  static const ::PROTOBUF_NAMESPACE_ID::Descriptor *descriptor() {
     return GetDescriptor();
   }
-  static const ::PROTOBUF_NAMESPACE_ID::Descriptor* GetDescriptor() {
+  static const ::PROTOBUF_NAMESPACE_ID::Descriptor *GetDescriptor() {
     return default_instance().GetMetadata().descriptor;
   }
-  static const ::PROTOBUF_NAMESPACE_ID::Reflection* GetReflection() {
+  static const ::PROTOBUF_NAMESPACE_ID::Reflection *GetReflection() {
     return default_instance().GetMetadata().reflection;
   }
-  static const ResultCode& default_instance() {
+  static const ResultCode &default_instance() {
     return *internal_default_instance();
   }
-  static inline const ResultCode* internal_default_instance() {
-    return reinterpret_cast<const ResultCode*>(
-               &_ResultCode_default_instance_);
+  static inline const ResultCode *internal_default_instance() {
+    return reinterpret_cast<const ResultCode *>(&_ResultCode_default_instance_);
   }
-  static constexpr int kIndexInFileMessages =
-    0;
+  static constexpr int kIndexInFileMessages = 0;
 
-  friend void swap(ResultCode& a, ResultCode& b) {
-    a.Swap(&b);
-  }
-  inline void Swap(ResultCode* other) {
-    if (other == this) return;
-  #ifdef PROTOBUF_FORCE_COPY_IN_SWAP
+  friend void swap(ResultCode &a, ResultCode &b) { a.Swap(&b); }
+  inline void Swap(ResultCode *other) {
+    if (other == this)
+      return;
+#ifdef PROTOBUF_FORCE_COPY_IN_SWAP
     if (GetOwningArena() != nullptr &&
         GetOwningArena() == other->GetOwningArena()) {
-   #else  // PROTOBUF_FORCE_COPY_IN_SWAP
+#else  // PROTOBUF_FORCE_COPY_IN_SWAP
     if (GetOwningArena() == other->GetOwningArena()) {
-  #endif  // !PROTOBUF_FORCE_COPY_IN_SWAP
+#endif // !PROTOBUF_FORCE_COPY_IN_SWAP
       InternalSwap(other);
     } else {
       ::PROTOBUF_NAMESPACE_ID::internal::GenericSwap(this, other);
     }
   }
-  void UnsafeArenaSwap(ResultCode* other) {
-    if (other == this) return;
+  void UnsafeArenaSwap(ResultCode *other) {
+    if (other == this)
+      return;
     GOOGLE_DCHECK(GetOwningArena() == other->GetOwningArena());
     InternalSwap(other);
   }
 
   // implements Message ----------------------------------------------
 
-  ResultCode* New(::PROTOBUF_NAMESPACE_ID::Arena* arena = nullptr) const final {
+  ResultCode *New(::PROTOBUF_NAMESPACE_ID::Arena *arena = nullptr) const final {
     return CreateMaybeMessage<ResultCode>(arena);
   }
   using ::PROTOBUF_NAMESPACE_ID::Message::CopyFrom;
-  void CopyFrom(const ResultCode& from);
+  void CopyFrom(const ResultCode &from);
   using ::PROTOBUF_NAMESPACE_ID::Message::MergeFrom;
-  void MergeFrom( const ResultCode& from) {
-    ResultCode::MergeImpl(*this, from);
-  }
-  private:
-  static void MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg);
-  public:
+  void MergeFrom(const ResultCode &from) { ResultCode::MergeImpl(*this, from); }
+
+private:
+  static void MergeImpl(::PROTOBUF_NAMESPACE_ID::Message &to_msg,
+                        const ::PROTOBUF_NAMESPACE_ID::Message &from_msg);
+
+public:
   PROTOBUF_ATTRIBUTE_REINITIALIZES void Clear() final;
   bool IsInitialized() const final;
 
   size_t ByteSizeLong() const final;
-  const char* _InternalParse(const char* ptr, ::PROTOBUF_NAMESPACE_ID::internal::ParseContext* ctx) final;
-  uint8_t* _InternalSerialize(
-      uint8_t* target, ::PROTOBUF_NAMESPACE_ID::io::EpsCopyOutputStream* stream) const final;
+  const char *
+  _InternalParse(const char *ptr,
+                 ::PROTOBUF_NAMESPACE_ID::internal::ParseContext *ctx) final;
+  uint8_t *_InternalSerialize(
+      uint8_t *target,
+      ::PROTOBUF_NAMESPACE_ID::io::EpsCopyOutputStream *stream) const final;
   int GetCachedSize() const final { return _impl_._cached_size_.Get(); }
 
-  private:
-  void SharedCtor(::PROTOBUF_NAMESPACE_ID::Arena* arena, bool is_message_owned);
+private:
+  void SharedCtor(::PROTOBUF_NAMESPACE_ID::Arena *arena, bool is_message_owned);
   void SharedDtor();
   void SetCachedSize(int size) const final;
-  void InternalSwap(ResultCode* other);
+  void InternalSwap(ResultCode *other);
 
-  private:
+private:
   friend class ::PROTOBUF_NAMESPACE_ID::internal::AnyMetadata;
   static ::PROTOBUF_NAMESPACE_ID::StringPiece FullMessageName() {
     return "Kuser.ResultCode";
   }
-  protected:
-  explicit ResultCode(::PROTOBUF_NAMESPACE_ID::Arena* arena,
-                       bool is_message_owned = false);
-  public:
 
+protected:
+  explicit ResultCode(::PROTOBUF_NAMESPACE_ID::Arena *arena,
+                      bool is_message_owned = false);
+
+public:
   static const ClassData _class_data_;
-  const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*GetClassData() const final;
+  const ::PROTOBUF_NAMESPACE_ID::Message::ClassData *GetClassData() const final;
 
   ::PROTOBUF_NAMESPACE_ID::Metadata GetMetadata() const final;
 
@@ -199,32 +216,36 @@ class ResultCode final :
   };
   // bytes errmsg = 2;
   void clear_errmsg();
-  const std::string& errmsg() const;
-  template <typename ArgT0 = const std::string&, typename... ArgT>
-  void set_errmsg(ArgT0&& arg0, ArgT... args);
-  std::string* mutable_errmsg();
-  PROTOBUF_NODISCARD std::string* release_errmsg();
-  void set_allocated_errmsg(std::string* errmsg);
-  private:
-  const std::string& _internal_errmsg() const;
-  inline PROTOBUF_ALWAYS_INLINE void _internal_set_errmsg(const std::string& value);
-  std::string* _internal_mutable_errmsg();
-  public:
+  const std::string &errmsg() const;
+  template <typename ArgT0 = const std::string &, typename... ArgT>
+  void set_errmsg(ArgT0 &&arg0, ArgT... args);
+  std::string *mutable_errmsg();
+  PROTOBUF_NODISCARD std::string *release_errmsg();
+  void set_allocated_errmsg(std::string *errmsg);
 
+private:
+  const std::string &_internal_errmsg() const;
+  inline PROTOBUF_ALWAYS_INLINE void
+  _internal_set_errmsg(const std::string &value);
+  std::string *_internal_mutable_errmsg();
+
+public:
   // int32 errcode = 1;
   void clear_errcode();
   int32_t errcode() const;
   void set_errcode(int32_t value);
-  private:
+
+private:
   int32_t _internal_errcode() const;
   void _internal_set_errcode(int32_t value);
-  public:
 
+public:
   // @@protoc_insertion_point(class_scope:Kuser.ResultCode)
- private:
+private:
   class _Internal;
 
-  template <typename T> friend class ::PROTOBUF_NAMESPACE_ID::Arena::InternalHelper;
+  template <typename T>
+  friend class ::PROTOBUF_NAMESPACE_ID::Arena::InternalHelper;
   typedef void InternalArenaConstructable_;
   typedef void DestructorSkippable_;
   struct Impl_ {
@@ -232,34 +253,40 @@ class ResultCode final :
     int32_t errcode_;
     mutable ::PROTOBUF_NAMESPACE_ID::internal::CachedSize _cached_size_;
   };
-  union { Impl_ _impl_; };
+  union {
+    Impl_ _impl_;
+  };
   friend struct ::TableStruct_user_2eproto;
 };
 // -------------------------------------------------------------------
 
-class LoginRequest final :
-    public ::PROTOBUF_NAMESPACE_ID::Message /* @@protoc_insertion_point(class_definition:Kuser.LoginRequest) */ {
- public:
+class LoginRequest final
+    : public ::PROTOBUF_NAMESPACE_ID::
+          Message /* @@protoc_insertion_point(class_definition:Kuser.LoginRequest)
+                   */
+{
+public:
   inline LoginRequest() : LoginRequest(nullptr) {}
   ~LoginRequest() override;
-  explicit PROTOBUF_CONSTEXPR LoginRequest(::PROTOBUF_NAMESPACE_ID::internal::ConstantInitialized);
+  explicit PROTOBUF_CONSTEXPR
+      LoginRequest(::PROTOBUF_NAMESPACE_ID::internal::ConstantInitialized);
 
-  LoginRequest(const LoginRequest& from);
-  LoginRequest(LoginRequest&& from) noexcept
-    : LoginRequest() {
+  LoginRequest(const LoginRequest &from);
+  LoginRequest(LoginRequest &&from) noexcept : LoginRequest() {
     *this = ::std::move(from);
   }
 
-  inline LoginRequest& operator=(const LoginRequest& from) {
+  inline LoginRequest &operator=(const LoginRequest &from) {
     CopyFrom(from);
     return *this;
   }
-  inline LoginRequest& operator=(LoginRequest&& from) noexcept {
-    if (this == &from) return *this;
+  inline LoginRequest &operator=(LoginRequest &&from) noexcept {
+    if (this == &from)
+      return *this;
     if (GetOwningArena() == from.GetOwningArena()
-  #ifdef PROTOBUF_FORCE_COPY_IN_MOVE
+#ifdef PROTOBUF_FORCE_COPY_IN_MOVE
         && GetOwningArena() != nullptr
-  #endif  // !PROTOBUF_FORCE_COPY_IN_MOVE
+#endif // !PROTOBUF_FORCE_COPY_IN_MOVE
     ) {
       InternalSwap(&from);
     } else {
@@ -268,88 +295,95 @@ class LoginRequest final :
     return *this;
   }
 
-  static const ::PROTOBUF_NAMESPACE_ID::Descriptor* descriptor() {
+  static const ::PROTOBUF_NAMESPACE_ID::Descriptor *descriptor() {
     return GetDescriptor();
   }
-  static const ::PROTOBUF_NAMESPACE_ID::Descriptor* GetDescriptor() {
+  static const ::PROTOBUF_NAMESPACE_ID::Descriptor *GetDescriptor() {
     return default_instance().GetMetadata().descriptor;
   }
-  static const ::PROTOBUF_NAMESPACE_ID::Reflection* GetReflection() {
+  static const ::PROTOBUF_NAMESPACE_ID::Reflection *GetReflection() {
     return default_instance().GetMetadata().reflection;
   }
-  static const LoginRequest& default_instance() {
+  static const LoginRequest &default_instance() {
     return *internal_default_instance();
   }
-  static inline const LoginRequest* internal_default_instance() {
-    return reinterpret_cast<const LoginRequest*>(
-               &_LoginRequest_default_instance_);
+  static inline const LoginRequest *internal_default_instance() {
+    return reinterpret_cast<const LoginRequest *>(
+        &_LoginRequest_default_instance_);
   }
-  static constexpr int kIndexInFileMessages =
-    1;
+  static constexpr int kIndexInFileMessages = 1;
 
-  friend void swap(LoginRequest& a, LoginRequest& b) {
-    a.Swap(&b);
-  }
-  inline void Swap(LoginRequest* other) {
-    if (other == this) return;
-  #ifdef PROTOBUF_FORCE_COPY_IN_SWAP
+  friend void swap(LoginRequest &a, LoginRequest &b) { a.Swap(&b); }
+  inline void Swap(LoginRequest *other) {
+    if (other == this)
+      return;
+#ifdef PROTOBUF_FORCE_COPY_IN_SWAP
     if (GetOwningArena() != nullptr &&
         GetOwningArena() == other->GetOwningArena()) {
-   #else  // PROTOBUF_FORCE_COPY_IN_SWAP
+#else  // PROTOBUF_FORCE_COPY_IN_SWAP
     if (GetOwningArena() == other->GetOwningArena()) {
-  #endif  // !PROTOBUF_FORCE_COPY_IN_SWAP
+#endif // !PROTOBUF_FORCE_COPY_IN_SWAP
       InternalSwap(other);
     } else {
       ::PROTOBUF_NAMESPACE_ID::internal::GenericSwap(this, other);
     }
   }
-  void UnsafeArenaSwap(LoginRequest* other) {
-    if (other == this) return;
+  void UnsafeArenaSwap(LoginRequest *other) {
+    if (other == this)
+      return;
     GOOGLE_DCHECK(GetOwningArena() == other->GetOwningArena());
     InternalSwap(other);
   }
 
   // implements Message ----------------------------------------------
 
-  LoginRequest* New(::PROTOBUF_NAMESPACE_ID::Arena* arena = nullptr) const final {
+  LoginRequest *
+  New(::PROTOBUF_NAMESPACE_ID::Arena *arena = nullptr) const final {
     return CreateMaybeMessage<LoginRequest>(arena);
   }
   using ::PROTOBUF_NAMESPACE_ID::Message::CopyFrom;
-  void CopyFrom(const LoginRequest& from);
+  void CopyFrom(const LoginRequest &from);
   using ::PROTOBUF_NAMESPACE_ID::Message::MergeFrom;
-  void MergeFrom( const LoginRequest& from) {
+  void MergeFrom(const LoginRequest &from) {
     LoginRequest::MergeImpl(*this, from);
   }
-  private:
-  static void MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg);
-  public:
+
+private:
+  static void MergeImpl(::PROTOBUF_NAMESPACE_ID::Message &to_msg,
+                        const ::PROTOBUF_NAMESPACE_ID::Message &from_msg);
+
+public:
   PROTOBUF_ATTRIBUTE_REINITIALIZES void Clear() final;
   bool IsInitialized() const final;
 
   size_t ByteSizeLong() const final;
-  const char* _InternalParse(const char* ptr, ::PROTOBUF_NAMESPACE_ID::internal::ParseContext* ctx) final;
-  uint8_t* _InternalSerialize(
-      uint8_t* target, ::PROTOBUF_NAMESPACE_ID::io::EpsCopyOutputStream* stream) const final;
+  const char *
+  _InternalParse(const char *ptr,
+                 ::PROTOBUF_NAMESPACE_ID::internal::ParseContext *ctx) final;
+  uint8_t *_InternalSerialize(
+      uint8_t *target,
+      ::PROTOBUF_NAMESPACE_ID::io::EpsCopyOutputStream *stream) const final;
   int GetCachedSize() const final { return _impl_._cached_size_.Get(); }
 
-  private:
-  void SharedCtor(::PROTOBUF_NAMESPACE_ID::Arena* arena, bool is_message_owned);
+private:
+  void SharedCtor(::PROTOBUF_NAMESPACE_ID::Arena *arena, bool is_message_owned);
   void SharedDtor();
   void SetCachedSize(int size) const final;
-  void InternalSwap(LoginRequest* other);
+  void InternalSwap(LoginRequest *other);
 
-  private:
+private:
   friend class ::PROTOBUF_NAMESPACE_ID::internal::AnyMetadata;
   static ::PROTOBUF_NAMESPACE_ID::StringPiece FullMessageName() {
     return "Kuser.LoginRequest";
   }
-  protected:
-  explicit LoginRequest(::PROTOBUF_NAMESPACE_ID::Arena* arena,
-                       bool is_message_owned = false);
-  public:
 
+protected:
+  explicit LoginRequest(::PROTOBUF_NAMESPACE_ID::Arena *arena,
+                        bool is_message_owned = false);
+
+public:
   static const ClassData _class_data_;
-  const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*GetClassData() const final;
+  const ::PROTOBUF_NAMESPACE_ID::Message::ClassData *GetClassData() const final;
 
   ::PROTOBUF_NAMESPACE_ID::Metadata GetMetadata() const final;
 
@@ -363,37 +397,42 @@ class LoginRequest final :
   };
   // bytes name = 1;
   void clear_name();
-  const std::string& name() const;
-  template <typename ArgT0 = const std::string&, typename... ArgT>
-  void set_name(ArgT0&& arg0, ArgT... args);
-  std::string* mutable_name();
-  PROTOBUF_NODISCARD std::string* release_name();
-  void set_allocated_name(std::string* name);
-  private:
-  const std::string& _internal_name() const;
-  inline PROTOBUF_ALWAYS_INLINE void _internal_set_name(const std::string& value);
-  std::string* _internal_mutable_name();
-  public:
+  const std::string &name() const;
+  template <typename ArgT0 = const std::string &, typename... ArgT>
+  void set_name(ArgT0 &&arg0, ArgT... args);
+  std::string *mutable_name();
+  PROTOBUF_NODISCARD std::string *release_name();
+  void set_allocated_name(std::string *name);
 
+private:
+  const std::string &_internal_name() const;
+  inline PROTOBUF_ALWAYS_INLINE void
+  _internal_set_name(const std::string &value);
+  std::string *_internal_mutable_name();
+
+public:
   // bytes pwd = 2;
   void clear_pwd();
-  const std::string& pwd() const;
-  template <typename ArgT0 = const std::string&, typename... ArgT>
-  void set_pwd(ArgT0&& arg0, ArgT... args);
-  std::string* mutable_pwd();
-  PROTOBUF_NODISCARD std::string* release_pwd();
-  void set_allocated_pwd(std::string* pwd);
-  private:
-  const std::string& _internal_pwd() const;
-  inline PROTOBUF_ALWAYS_INLINE void _internal_set_pwd(const std::string& value);
-  std::string* _internal_mutable_pwd();
-  public:
+  const std::string &pwd() const;
+  template <typename ArgT0 = const std::string &, typename... ArgT>
+  void set_pwd(ArgT0 &&arg0, ArgT... args);
+  std::string *mutable_pwd();
+  PROTOBUF_NODISCARD std::string *release_pwd();
+  void set_allocated_pwd(std::string *pwd);
 
+private:
+  const std::string &_internal_pwd() const;
+  inline PROTOBUF_ALWAYS_INLINE void
+  _internal_set_pwd(const std::string &value);
+  std::string *_internal_mutable_pwd();
+
+public:
   // @@protoc_insertion_point(class_scope:Kuser.LoginRequest)
- private:
+private:
   class _Internal;
 
-  template <typename T> friend class ::PROTOBUF_NAMESPACE_ID::Arena::InternalHelper;
+  template <typename T>
+  friend class ::PROTOBUF_NAMESPACE_ID::Arena::InternalHelper;
   typedef void InternalArenaConstructable_;
   typedef void DestructorSkippable_;
   struct Impl_ {
@@ -401,34 +440,40 @@ class LoginRequest final :
     ::PROTOBUF_NAMESPACE_ID::internal::ArenaStringPtr pwd_;
     mutable ::PROTOBUF_NAMESPACE_ID::internal::CachedSize _cached_size_;
   };
-  union { Impl_ _impl_; };
+  union {
+    Impl_ _impl_;
+  };
   friend struct ::TableStruct_user_2eproto;
 };
 // -------------------------------------------------------------------
 
-class LoginResponse final :
-    public ::PROTOBUF_NAMESPACE_ID::Message /* @@protoc_insertion_point(class_definition:Kuser.LoginResponse) */ {
- public:
+class LoginResponse final
+    : public ::PROTOBUF_NAMESPACE_ID::
+          Message /* @@protoc_insertion_point(class_definition:Kuser.LoginResponse)
+                   */
+{
+public:
   inline LoginResponse() : LoginResponse(nullptr) {}
   ~LoginResponse() override;
-  explicit PROTOBUF_CONSTEXPR LoginResponse(::PROTOBUF_NAMESPACE_ID::internal::ConstantInitialized);
+  explicit PROTOBUF_CONSTEXPR
+      LoginResponse(::PROTOBUF_NAMESPACE_ID::internal::ConstantInitialized);
 
-  LoginResponse(const LoginResponse& from);
-  LoginResponse(LoginResponse&& from) noexcept
-    : LoginResponse() {
+  LoginResponse(const LoginResponse &from);
+  LoginResponse(LoginResponse &&from) noexcept : LoginResponse() {
     *this = ::std::move(from);
   }
 
-  inline LoginResponse& operator=(const LoginResponse& from) {
+  inline LoginResponse &operator=(const LoginResponse &from) {
     CopyFrom(from);
     return *this;
   }
-  inline LoginResponse& operator=(LoginResponse&& from) noexcept {
-    if (this == &from) return *this;
+  inline LoginResponse &operator=(LoginResponse &&from) noexcept {
+    if (this == &from)
+      return *this;
     if (GetOwningArena() == from.GetOwningArena()
-  #ifdef PROTOBUF_FORCE_COPY_IN_MOVE
+#ifdef PROTOBUF_FORCE_COPY_IN_MOVE
         && GetOwningArena() != nullptr
-  #endif  // !PROTOBUF_FORCE_COPY_IN_MOVE
+#endif // !PROTOBUF_FORCE_COPY_IN_MOVE
     ) {
       InternalSwap(&from);
     } else {
@@ -437,88 +482,95 @@ class LoginResponse final :
     return *this;
   }
 
-  static const ::PROTOBUF_NAMESPACE_ID::Descriptor* descriptor() {
+  static const ::PROTOBUF_NAMESPACE_ID::Descriptor *descriptor() {
     return GetDescriptor();
   }
-  static const ::PROTOBUF_NAMESPACE_ID::Descriptor* GetDescriptor() {
+  static const ::PROTOBUF_NAMESPACE_ID::Descriptor *GetDescriptor() {
     return default_instance().GetMetadata().descriptor;
   }
-  static const ::PROTOBUF_NAMESPACE_ID::Reflection* GetReflection() {
+  static const ::PROTOBUF_NAMESPACE_ID::Reflection *GetReflection() {
     return default_instance().GetMetadata().reflection;
   }
-  static const LoginResponse& default_instance() {
+  static const LoginResponse &default_instance() {
     return *internal_default_instance();
   }
-  static inline const LoginResponse* internal_default_instance() {
-    return reinterpret_cast<const LoginResponse*>(
-               &_LoginResponse_default_instance_);
+  static inline const LoginResponse *internal_default_instance() {
+    return reinterpret_cast<const LoginResponse *>(
+        &_LoginResponse_default_instance_);
   }
-  static constexpr int kIndexInFileMessages =
-    2;
+  static constexpr int kIndexInFileMessages = 2;
 
-  friend void swap(LoginResponse& a, LoginResponse& b) {
-    a.Swap(&b);
-  }
-  inline void Swap(LoginResponse* other) {
-    if (other == this) return;
-  #ifdef PROTOBUF_FORCE_COPY_IN_SWAP
+  friend void swap(LoginResponse &a, LoginResponse &b) { a.Swap(&b); }
+  inline void Swap(LoginResponse *other) {
+    if (other == this)
+      return;
+#ifdef PROTOBUF_FORCE_COPY_IN_SWAP
     if (GetOwningArena() != nullptr &&
         GetOwningArena() == other->GetOwningArena()) {
-   #else  // PROTOBUF_FORCE_COPY_IN_SWAP
+#else  // PROTOBUF_FORCE_COPY_IN_SWAP
     if (GetOwningArena() == other->GetOwningArena()) {
-  #endif  // !PROTOBUF_FORCE_COPY_IN_SWAP
+#endif // !PROTOBUF_FORCE_COPY_IN_SWAP
       InternalSwap(other);
     } else {
       ::PROTOBUF_NAMESPACE_ID::internal::GenericSwap(this, other);
     }
   }
-  void UnsafeArenaSwap(LoginResponse* other) {
-    if (other == this) return;
+  void UnsafeArenaSwap(LoginResponse *other) {
+    if (other == this)
+      return;
     GOOGLE_DCHECK(GetOwningArena() == other->GetOwningArena());
     InternalSwap(other);
   }
 
   // implements Message ----------------------------------------------
 
-  LoginResponse* New(::PROTOBUF_NAMESPACE_ID::Arena* arena = nullptr) const final {
+  LoginResponse *
+  New(::PROTOBUF_NAMESPACE_ID::Arena *arena = nullptr) const final {
     return CreateMaybeMessage<LoginResponse>(arena);
   }
   using ::PROTOBUF_NAMESPACE_ID::Message::CopyFrom;
-  void CopyFrom(const LoginResponse& from);
+  void CopyFrom(const LoginResponse &from);
   using ::PROTOBUF_NAMESPACE_ID::Message::MergeFrom;
-  void MergeFrom( const LoginResponse& from) {
+  void MergeFrom(const LoginResponse &from) {
     LoginResponse::MergeImpl(*this, from);
   }
-  private:
-  static void MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg);
-  public:
+
+private:
+  static void MergeImpl(::PROTOBUF_NAMESPACE_ID::Message &to_msg,
+                        const ::PROTOBUF_NAMESPACE_ID::Message &from_msg);
+
+public:
   PROTOBUF_ATTRIBUTE_REINITIALIZES void Clear() final;
   bool IsInitialized() const final;
 
   size_t ByteSizeLong() const final;
-  const char* _InternalParse(const char* ptr, ::PROTOBUF_NAMESPACE_ID::internal::ParseContext* ctx) final;
-  uint8_t* _InternalSerialize(
-      uint8_t* target, ::PROTOBUF_NAMESPACE_ID::io::EpsCopyOutputStream* stream) const final;
+  const char *
+  _InternalParse(const char *ptr,
+                 ::PROTOBUF_NAMESPACE_ID::internal::ParseContext *ctx) final;
+  uint8_t *_InternalSerialize(
+      uint8_t *target,
+      ::PROTOBUF_NAMESPACE_ID::io::EpsCopyOutputStream *stream) const final;
   int GetCachedSize() const final { return _impl_._cached_size_.Get(); }
 
-  private:
-  void SharedCtor(::PROTOBUF_NAMESPACE_ID::Arena* arena, bool is_message_owned);
+private:
+  void SharedCtor(::PROTOBUF_NAMESPACE_ID::Arena *arena, bool is_message_owned);
   void SharedDtor();
   void SetCachedSize(int size) const final;
-  void InternalSwap(LoginResponse* other);
+  void InternalSwap(LoginResponse *other);
 
-  private:
+private:
   friend class ::PROTOBUF_NAMESPACE_ID::internal::AnyMetadata;
   static ::PROTOBUF_NAMESPACE_ID::StringPiece FullMessageName() {
     return "Kuser.LoginResponse";
   }
-  protected:
-  explicit LoginResponse(::PROTOBUF_NAMESPACE_ID::Arena* arena,
-                       bool is_message_owned = false);
-  public:
 
+protected:
+  explicit LoginResponse(::PROTOBUF_NAMESPACE_ID::Arena *arena,
+                         bool is_message_owned = false);
+
+public:
   static const ClassData _class_data_;
-  const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*GetClassData() const final;
+  const ::PROTOBUF_NAMESPACE_ID::Message::ClassData *GetClassData() const final;
 
   ::PROTOBUF_NAMESPACE_ID::Metadata GetMetadata() const final;
 
@@ -532,71 +584,82 @@ class LoginResponse final :
   };
   // .Kuser.ResultCode result = 1;
   bool has_result() const;
-  private:
+
+private:
   bool _internal_has_result() const;
-  public:
+
+public:
   void clear_result();
-  const ::Kuser::ResultCode& result() const;
-  PROTOBUF_NODISCARD ::Kuser::ResultCode* release_result();
-  ::Kuser::ResultCode* mutable_result();
-  void set_allocated_result(::Kuser::ResultCode* result);
-  private:
-  const ::Kuser::ResultCode& _internal_result() const;
-  ::Kuser::ResultCode* _internal_mutable_result();
-  public:
-  void unsafe_arena_set_allocated_result(
-      ::Kuser::ResultCode* result);
-  ::Kuser::ResultCode* unsafe_arena_release_result();
+  const ::Kuser::ResultCode &result() const;
+  PROTOBUF_NODISCARD ::Kuser::ResultCode *release_result();
+  ::Kuser::ResultCode *mutable_result();
+  void set_allocated_result(::Kuser::ResultCode *result);
+
+private:
+  const ::Kuser::ResultCode &_internal_result() const;
+  ::Kuser::ResultCode *_internal_mutable_result();
+
+public:
+  void unsafe_arena_set_allocated_result(::Kuser::ResultCode *result);
+  ::Kuser::ResultCode *unsafe_arena_release_result();
 
   // bool success = 2;
   void clear_success();
   bool success() const;
   void set_success(bool value);
-  private:
+
+private:
   bool _internal_success() const;
   void _internal_set_success(bool value);
-  public:
 
+public:
   // @@protoc_insertion_point(class_scope:Kuser.LoginResponse)
- private:
+private:
   class _Internal;
 
-  template <typename T> friend class ::PROTOBUF_NAMESPACE_ID::Arena::InternalHelper;
+  template <typename T>
+  friend class ::PROTOBUF_NAMESPACE_ID::Arena::InternalHelper;
   typedef void InternalArenaConstructable_;
   typedef void DestructorSkippable_;
   struct Impl_ {
-    ::Kuser::ResultCode* result_;
+    ::Kuser::ResultCode *result_;
     bool success_;
     mutable ::PROTOBUF_NAMESPACE_ID::internal::CachedSize _cached_size_;
   };
-  union { Impl_ _impl_; };
+  union {
+    Impl_ _impl_;
+  };
   friend struct ::TableStruct_user_2eproto;
 };
 // -------------------------------------------------------------------
 
-class RegisterRequest final :
-    public ::PROTOBUF_NAMESPACE_ID::Message /* @@protoc_insertion_point(class_definition:Kuser.RegisterRequest) */ {
- public:
+class RegisterRequest final
+    : public ::PROTOBUF_NAMESPACE_ID::
+          Message /* @@protoc_insertion_point(class_definition:Kuser.RegisterRequest)
+                   */
+{
+public:
   inline RegisterRequest() : RegisterRequest(nullptr) {}
   ~RegisterRequest() override;
-  explicit PROTOBUF_CONSTEXPR RegisterRequest(::PROTOBUF_NAMESPACE_ID::internal::ConstantInitialized);
+  explicit PROTOBUF_CONSTEXPR
+      RegisterRequest(::PROTOBUF_NAMESPACE_ID::internal::ConstantInitialized);
 
-  RegisterRequest(const RegisterRequest& from);
-  RegisterRequest(RegisterRequest&& from) noexcept
-    : RegisterRequest() {
+  RegisterRequest(const RegisterRequest &from);
+  RegisterRequest(RegisterRequest &&from) noexcept : RegisterRequest() {
     *this = ::std::move(from);
   }
 
-  inline RegisterRequest& operator=(const RegisterRequest& from) {
+  inline RegisterRequest &operator=(const RegisterRequest &from) {
     CopyFrom(from);
     return *this;
   }
-  inline RegisterRequest& operator=(RegisterRequest&& from) noexcept {
-    if (this == &from) return *this;
+  inline RegisterRequest &operator=(RegisterRequest &&from) noexcept {
+    if (this == &from)
+      return *this;
     if (GetOwningArena() == from.GetOwningArena()
-  #ifdef PROTOBUF_FORCE_COPY_IN_MOVE
+#ifdef PROTOBUF_FORCE_COPY_IN_MOVE
         && GetOwningArena() != nullptr
-  #endif  // !PROTOBUF_FORCE_COPY_IN_MOVE
+#endif // !PROTOBUF_FORCE_COPY_IN_MOVE
     ) {
       InternalSwap(&from);
     } else {
@@ -605,88 +668,95 @@ class RegisterRequest final :
     return *this;
   }
 
-  static const ::PROTOBUF_NAMESPACE_ID::Descriptor* descriptor() {
+  static const ::PROTOBUF_NAMESPACE_ID::Descriptor *descriptor() {
     return GetDescriptor();
   }
-  static const ::PROTOBUF_NAMESPACE_ID::Descriptor* GetDescriptor() {
+  static const ::PROTOBUF_NAMESPACE_ID::Descriptor *GetDescriptor() {
     return default_instance().GetMetadata().descriptor;
   }
-  static const ::PROTOBUF_NAMESPACE_ID::Reflection* GetReflection() {
+  static const ::PROTOBUF_NAMESPACE_ID::Reflection *GetReflection() {
     return default_instance().GetMetadata().reflection;
   }
-  static const RegisterRequest& default_instance() {
+  static const RegisterRequest &default_instance() {
     return *internal_default_instance();
   }
-  static inline const RegisterRequest* internal_default_instance() {
-    return reinterpret_cast<const RegisterRequest*>(
-               &_RegisterRequest_default_instance_);
+  static inline const RegisterRequest *internal_default_instance() {
+    return reinterpret_cast<const RegisterRequest *>(
+        &_RegisterRequest_default_instance_);
   }
-  static constexpr int kIndexInFileMessages =
-    3;
+  static constexpr int kIndexInFileMessages = 3;
 
-  friend void swap(RegisterRequest& a, RegisterRequest& b) {
-    a.Swap(&b);
-  }
-  inline void Swap(RegisterRequest* other) {
-    if (other == this) return;
-  #ifdef PROTOBUF_FORCE_COPY_IN_SWAP
+  friend void swap(RegisterRequest &a, RegisterRequest &b) { a.Swap(&b); }
+  inline void Swap(RegisterRequest *other) {
+    if (other == this)
+      return;
+#ifdef PROTOBUF_FORCE_COPY_IN_SWAP
     if (GetOwningArena() != nullptr &&
         GetOwningArena() == other->GetOwningArena()) {
-   #else  // PROTOBUF_FORCE_COPY_IN_SWAP
+#else  // PROTOBUF_FORCE_COPY_IN_SWAP
     if (GetOwningArena() == other->GetOwningArena()) {
-  #endif  // !PROTOBUF_FORCE_COPY_IN_SWAP
+#endif // !PROTOBUF_FORCE_COPY_IN_SWAP
       InternalSwap(other);
     } else {
       ::PROTOBUF_NAMESPACE_ID::internal::GenericSwap(this, other);
     }
   }
-  void UnsafeArenaSwap(RegisterRequest* other) {
-    if (other == this) return;
+  void UnsafeArenaSwap(RegisterRequest *other) {
+    if (other == this)
+      return;
     GOOGLE_DCHECK(GetOwningArena() == other->GetOwningArena());
     InternalSwap(other);
   }
 
   // implements Message ----------------------------------------------
 
-  RegisterRequest* New(::PROTOBUF_NAMESPACE_ID::Arena* arena = nullptr) const final {
+  RegisterRequest *
+  New(::PROTOBUF_NAMESPACE_ID::Arena *arena = nullptr) const final {
     return CreateMaybeMessage<RegisterRequest>(arena);
   }
   using ::PROTOBUF_NAMESPACE_ID::Message::CopyFrom;
-  void CopyFrom(const RegisterRequest& from);
+  void CopyFrom(const RegisterRequest &from);
   using ::PROTOBUF_NAMESPACE_ID::Message::MergeFrom;
-  void MergeFrom( const RegisterRequest& from) {
+  void MergeFrom(const RegisterRequest &from) {
     RegisterRequest::MergeImpl(*this, from);
   }
-  private:
-  static void MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg);
-  public:
+
+private:
+  static void MergeImpl(::PROTOBUF_NAMESPACE_ID::Message &to_msg,
+                        const ::PROTOBUF_NAMESPACE_ID::Message &from_msg);
+
+public:
   PROTOBUF_ATTRIBUTE_REINITIALIZES void Clear() final;
   bool IsInitialized() const final;
 
   size_t ByteSizeLong() const final;
-  const char* _InternalParse(const char* ptr, ::PROTOBUF_NAMESPACE_ID::internal::ParseContext* ctx) final;
-  uint8_t* _InternalSerialize(
-      uint8_t* target, ::PROTOBUF_NAMESPACE_ID::io::EpsCopyOutputStream* stream) const final;
+  const char *
+  _InternalParse(const char *ptr,
+                 ::PROTOBUF_NAMESPACE_ID::internal::ParseContext *ctx) final;
+  uint8_t *_InternalSerialize(
+      uint8_t *target,
+      ::PROTOBUF_NAMESPACE_ID::io::EpsCopyOutputStream *stream) const final;
   int GetCachedSize() const final { return _impl_._cached_size_.Get(); }
 
-  private:
-  void SharedCtor(::PROTOBUF_NAMESPACE_ID::Arena* arena, bool is_message_owned);
+private:
+  void SharedCtor(::PROTOBUF_NAMESPACE_ID::Arena *arena, bool is_message_owned);
   void SharedDtor();
   void SetCachedSize(int size) const final;
-  void InternalSwap(RegisterRequest* other);
+  void InternalSwap(RegisterRequest *other);
 
-  private:
+private:
   friend class ::PROTOBUF_NAMESPACE_ID::internal::AnyMetadata;
   static ::PROTOBUF_NAMESPACE_ID::StringPiece FullMessageName() {
     return "Kuser.RegisterRequest";
   }
-  protected:
-  explicit RegisterRequest(::PROTOBUF_NAMESPACE_ID::Arena* arena,
-                       bool is_message_owned = false);
-  public:
 
+protected:
+  explicit RegisterRequest(::PROTOBUF_NAMESPACE_ID::Arena *arena,
+                           bool is_message_owned = false);
+
+public:
   static const ClassData _class_data_;
-  const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*GetClassData() const final;
+  const ::PROTOBUF_NAMESPACE_ID::Message::ClassData *GetClassData() const final;
 
   ::PROTOBUF_NAMESPACE_ID::Metadata GetMetadata() const final;
 
@@ -701,46 +771,52 @@ class RegisterRequest final :
   };
   // bytes name = 2;
   void clear_name();
-  const std::string& name() const;
-  template <typename ArgT0 = const std::string&, typename... ArgT>
-  void set_name(ArgT0&& arg0, ArgT... args);
-  std::string* mutable_name();
-  PROTOBUF_NODISCARD std::string* release_name();
-  void set_allocated_name(std::string* name);
-  private:
-  const std::string& _internal_name() const;
-  inline PROTOBUF_ALWAYS_INLINE void _internal_set_name(const std::string& value);
-  std::string* _internal_mutable_name();
-  public:
+  const std::string &name() const;
+  template <typename ArgT0 = const std::string &, typename... ArgT>
+  void set_name(ArgT0 &&arg0, ArgT... args);
+  std::string *mutable_name();
+  PROTOBUF_NODISCARD std::string *release_name();
+  void set_allocated_name(std::string *name);
 
+private:
+  const std::string &_internal_name() const;
+  inline PROTOBUF_ALWAYS_INLINE void
+  _internal_set_name(const std::string &value);
+  std::string *_internal_mutable_name();
+
+public:
   // bytes pwd = 3;
   void clear_pwd();
-  const std::string& pwd() const;
-  template <typename ArgT0 = const std::string&, typename... ArgT>
-  void set_pwd(ArgT0&& arg0, ArgT... args);
-  std::string* mutable_pwd();
-  PROTOBUF_NODISCARD std::string* release_pwd();
-  void set_allocated_pwd(std::string* pwd);
-  private:
-  const std::string& _internal_pwd() const;
-  inline PROTOBUF_ALWAYS_INLINE void _internal_set_pwd(const std::string& value);
-  std::string* _internal_mutable_pwd();
-  public:
+  const std::string &pwd() const;
+  template <typename ArgT0 = const std::string &, typename... ArgT>
+  void set_pwd(ArgT0 &&arg0, ArgT... args);
+  std::string *mutable_pwd();
+  PROTOBUF_NODISCARD std::string *release_pwd();
+  void set_allocated_pwd(std::string *pwd);
 
+private:
+  const std::string &_internal_pwd() const;
+  inline PROTOBUF_ALWAYS_INLINE void
+  _internal_set_pwd(const std::string &value);
+  std::string *_internal_mutable_pwd();
+
+public:
   // uint32 id = 1;
   void clear_id();
   uint32_t id() const;
   void set_id(uint32_t value);
-  private:
+
+private:
   uint32_t _internal_id() const;
   void _internal_set_id(uint32_t value);
-  public:
 
+public:
   // @@protoc_insertion_point(class_scope:Kuser.RegisterRequest)
- private:
+private:
   class _Internal;
 
-  template <typename T> friend class ::PROTOBUF_NAMESPACE_ID::Arena::InternalHelper;
+  template <typename T>
+  friend class ::PROTOBUF_NAMESPACE_ID::Arena::InternalHelper;
   typedef void InternalArenaConstructable_;
   typedef void DestructorSkippable_;
   struct Impl_ {
@@ -749,34 +825,40 @@ class RegisterRequest final :
     uint32_t id_;
     mutable ::PROTOBUF_NAMESPACE_ID::internal::CachedSize _cached_size_;
   };
-  union { Impl_ _impl_; };
+  union {
+    Impl_ _impl_;
+  };
   friend struct ::TableStruct_user_2eproto;
 };
 // -------------------------------------------------------------------
 
-class RegisterResponse final :
-    public ::PROTOBUF_NAMESPACE_ID::Message /* @@protoc_insertion_point(class_definition:Kuser.RegisterResponse) */ {
- public:
+class RegisterResponse final
+    : public ::PROTOBUF_NAMESPACE_ID::
+          Message /* @@protoc_insertion_point(class_definition:Kuser.RegisterResponse)
+                   */
+{
+public:
   inline RegisterResponse() : RegisterResponse(nullptr) {}
   ~RegisterResponse() override;
-  explicit PROTOBUF_CONSTEXPR RegisterResponse(::PROTOBUF_NAMESPACE_ID::internal::ConstantInitialized);
+  explicit PROTOBUF_CONSTEXPR
+      RegisterResponse(::PROTOBUF_NAMESPACE_ID::internal::ConstantInitialized);
 
-  RegisterResponse(const RegisterResponse& from);
-  RegisterResponse(RegisterResponse&& from) noexcept
-    : RegisterResponse() {
+  RegisterResponse(const RegisterResponse &from);
+  RegisterResponse(RegisterResponse &&from) noexcept : RegisterResponse() {
     *this = ::std::move(from);
   }
 
-  inline RegisterResponse& operator=(const RegisterResponse& from) {
+  inline RegisterResponse &operator=(const RegisterResponse &from) {
     CopyFrom(from);
     return *this;
   }
-  inline RegisterResponse& operator=(RegisterResponse&& from) noexcept {
-    if (this == &from) return *this;
+  inline RegisterResponse &operator=(RegisterResponse &&from) noexcept {
+    if (this == &from)
+      return *this;
     if (GetOwningArena() == from.GetOwningArena()
-  #ifdef PROTOBUF_FORCE_COPY_IN_MOVE
+#ifdef PROTOBUF_FORCE_COPY_IN_MOVE
         && GetOwningArena() != nullptr
-  #endif  // !PROTOBUF_FORCE_COPY_IN_MOVE
+#endif // !PROTOBUF_FORCE_COPY_IN_MOVE
     ) {
       InternalSwap(&from);
     } else {
@@ -785,88 +867,95 @@ class RegisterResponse final :
     return *this;
   }
 
-  static const ::PROTOBUF_NAMESPACE_ID::Descriptor* descriptor() {
+  static const ::PROTOBUF_NAMESPACE_ID::Descriptor *descriptor() {
     return GetDescriptor();
   }
-  static const ::PROTOBUF_NAMESPACE_ID::Descriptor* GetDescriptor() {
+  static const ::PROTOBUF_NAMESPACE_ID::Descriptor *GetDescriptor() {
     return default_instance().GetMetadata().descriptor;
   }
-  static const ::PROTOBUF_NAMESPACE_ID::Reflection* GetReflection() {
+  static const ::PROTOBUF_NAMESPACE_ID::Reflection *GetReflection() {
     return default_instance().GetMetadata().reflection;
   }
-  static const RegisterResponse& default_instance() {
+  static const RegisterResponse &default_instance() {
     return *internal_default_instance();
   }
-  static inline const RegisterResponse* internal_default_instance() {
-    return reinterpret_cast<const RegisterResponse*>(
-               &_RegisterResponse_default_instance_);
+  static inline const RegisterResponse *internal_default_instance() {
+    return reinterpret_cast<const RegisterResponse *>(
+        &_RegisterResponse_default_instance_);
   }
-  static constexpr int kIndexInFileMessages =
-    4;
+  static constexpr int kIndexInFileMessages = 4;
 
-  friend void swap(RegisterResponse& a, RegisterResponse& b) {
-    a.Swap(&b);
-  }
-  inline void Swap(RegisterResponse* other) {
-    if (other == this) return;
-  #ifdef PROTOBUF_FORCE_COPY_IN_SWAP
+  friend void swap(RegisterResponse &a, RegisterResponse &b) { a.Swap(&b); }
+  inline void Swap(RegisterResponse *other) {
+    if (other == this)
+      return;
+#ifdef PROTOBUF_FORCE_COPY_IN_SWAP
     if (GetOwningArena() != nullptr &&
         GetOwningArena() == other->GetOwningArena()) {
-   #else  // PROTOBUF_FORCE_COPY_IN_SWAP
+#else  // PROTOBUF_FORCE_COPY_IN_SWAP
     if (GetOwningArena() == other->GetOwningArena()) {
-  #endif  // !PROTOBUF_FORCE_COPY_IN_SWAP
+#endif // !PROTOBUF_FORCE_COPY_IN_SWAP
       InternalSwap(other);
     } else {
       ::PROTOBUF_NAMESPACE_ID::internal::GenericSwap(this, other);
     }
   }
-  void UnsafeArenaSwap(RegisterResponse* other) {
-    if (other == this) return;
+  void UnsafeArenaSwap(RegisterResponse *other) {
+    if (other == this)
+      return;
     GOOGLE_DCHECK(GetOwningArena() == other->GetOwningArena());
     InternalSwap(other);
   }
 
   // implements Message ----------------------------------------------
 
-  RegisterResponse* New(::PROTOBUF_NAMESPACE_ID::Arena* arena = nullptr) const final {
+  RegisterResponse *
+  New(::PROTOBUF_NAMESPACE_ID::Arena *arena = nullptr) const final {
     return CreateMaybeMessage<RegisterResponse>(arena);
   }
   using ::PROTOBUF_NAMESPACE_ID::Message::CopyFrom;
-  void CopyFrom(const RegisterResponse& from);
+  void CopyFrom(const RegisterResponse &from);
   using ::PROTOBUF_NAMESPACE_ID::Message::MergeFrom;
-  void MergeFrom( const RegisterResponse& from) {
+  void MergeFrom(const RegisterResponse &from) {
     RegisterResponse::MergeImpl(*this, from);
   }
-  private:
-  static void MergeImpl(::PROTOBUF_NAMESPACE_ID::Message& to_msg, const ::PROTOBUF_NAMESPACE_ID::Message& from_msg);
-  public:
+
+private:
+  static void MergeImpl(::PROTOBUF_NAMESPACE_ID::Message &to_msg,
+                        const ::PROTOBUF_NAMESPACE_ID::Message &from_msg);
+
+public:
   PROTOBUF_ATTRIBUTE_REINITIALIZES void Clear() final;
   bool IsInitialized() const final;
 
   size_t ByteSizeLong() const final;
-  const char* _InternalParse(const char* ptr, ::PROTOBUF_NAMESPACE_ID::internal::ParseContext* ctx) final;
-  uint8_t* _InternalSerialize(
-      uint8_t* target, ::PROTOBUF_NAMESPACE_ID::io::EpsCopyOutputStream* stream) const final;
+  const char *
+  _InternalParse(const char *ptr,
+                 ::PROTOBUF_NAMESPACE_ID::internal::ParseContext *ctx) final;
+  uint8_t *_InternalSerialize(
+      uint8_t *target,
+      ::PROTOBUF_NAMESPACE_ID::io::EpsCopyOutputStream *stream) const final;
   int GetCachedSize() const final { return _impl_._cached_size_.Get(); }
 
-  private:
-  void SharedCtor(::PROTOBUF_NAMESPACE_ID::Arena* arena, bool is_message_owned);
+private:
+  void SharedCtor(::PROTOBUF_NAMESPACE_ID::Arena *arena, bool is_message_owned);
   void SharedDtor();
   void SetCachedSize(int size) const final;
-  void InternalSwap(RegisterResponse* other);
+  void InternalSwap(RegisterResponse *other);
 
-  private:
+private:
   friend class ::PROTOBUF_NAMESPACE_ID::internal::AnyMetadata;
   static ::PROTOBUF_NAMESPACE_ID::StringPiece FullMessageName() {
     return "Kuser.RegisterResponse";
   }
-  protected:
-  explicit RegisterResponse(::PROTOBUF_NAMESPACE_ID::Arena* arena,
-                       bool is_message_owned = false);
-  public:
 
+protected:
+  explicit RegisterResponse(::PROTOBUF_NAMESPACE_ID::Arena *arena,
+                            bool is_message_owned = false);
+
+public:
   static const ClassData _class_data_;
-  const ::PROTOBUF_NAMESPACE_ID::Message::ClassData*GetClassData() const final;
+  const ::PROTOBUF_NAMESPACE_ID::Message::ClassData *GetClassData() const final;
 
   ::PROTOBUF_NAMESPACE_ID::Metadata GetMetadata() const final;
 
@@ -880,44 +969,51 @@ class RegisterResponse final :
   };
   // .Kuser.ResultCode result = 1;
   bool has_result() const;
-  private:
+
+private:
   bool _internal_has_result() const;
-  public:
+
+public:
   void clear_result();
-  const ::Kuser::ResultCode& result() const;
-  PROTOBUF_NODISCARD ::Kuser::ResultCode* release_result();
-  ::Kuser::ResultCode* mutable_result();
-  void set_allocated_result(::Kuser::ResultCode* result);
-  private:
-  const ::Kuser::ResultCode& _internal_result() const;
-  ::Kuser::ResultCode* _internal_mutable_result();
-  public:
-  void unsafe_arena_set_allocated_result(
-      ::Kuser::ResultCode* result);
-  ::Kuser::ResultCode* unsafe_arena_release_result();
+  const ::Kuser::ResultCode &result() const;
+  PROTOBUF_NODISCARD ::Kuser::ResultCode *release_result();
+  ::Kuser::ResultCode *mutable_result();
+  void set_allocated_result(::Kuser::ResultCode *result);
+
+private:
+  const ::Kuser::ResultCode &_internal_result() const;
+  ::Kuser::ResultCode *_internal_mutable_result();
+
+public:
+  void unsafe_arena_set_allocated_result(::Kuser::ResultCode *result);
+  ::Kuser::ResultCode *unsafe_arena_release_result();
 
   // bool success = 2;
   void clear_success();
   bool success() const;
   void set_success(bool value);
-  private:
+
+private:
   bool _internal_success() const;
   void _internal_set_success(bool value);
-  public:
 
+public:
   // @@protoc_insertion_point(class_scope:Kuser.RegisterResponse)
- private:
+private:
   class _Internal;
 
-  template <typename T> friend class ::PROTOBUF_NAMESPACE_ID::Arena::InternalHelper;
+  template <typename T>
+  friend class ::PROTOBUF_NAMESPACE_ID::Arena::InternalHelper;
   typedef void InternalArenaConstructable_;
   typedef void DestructorSkippable_;
   struct Impl_ {
-    ::Kuser::ResultCode* result_;
+    ::Kuser::ResultCode *result_;
     bool success_;
     mutable ::PROTOBUF_NAMESPACE_ID::internal::CachedSize _cached_size_;
   };
-  union { Impl_ _impl_; };
+  union {
+    Impl_ _impl_;
+  };
   friend struct ::TableStruct_user_2eproto;
 };
 // ===================================================================
@@ -925,92 +1021,89 @@ class RegisterResponse final :
 class UserServiceRpc_Stub;
 
 class UserServiceRpc : public ::PROTOBUF_NAMESPACE_ID::Service {
- protected:
+protected:
   // This class should be treated as an abstract interface.
-  inline UserServiceRpc() {};
- public:
+  inline UserServiceRpc(){};
+
+public:
   virtual ~UserServiceRpc();
 
   typedef UserServiceRpc_Stub Stub;
 
-  static const ::PROTOBUF_NAMESPACE_ID::ServiceDescriptor* descriptor();
+  static const ::PROTOBUF_NAMESPACE_ID::ServiceDescriptor *descriptor();
 
-  virtual void Login(::PROTOBUF_NAMESPACE_ID::RpcController* controller,
-                       const ::Kuser::LoginRequest* request,
-                       ::Kuser::LoginResponse* response,
-                       ::google::protobuf::Closure* done);
-  virtual void Register(::PROTOBUF_NAMESPACE_ID::RpcController* controller,
-                       const ::Kuser::RegisterRequest* request,
-                       ::Kuser::RegisterResponse* response,
-                       ::google::protobuf::Closure* done);
+  virtual void Login(::PROTOBUF_NAMESPACE_ID::RpcController *controller,
+                     const ::Kuser::LoginRequest *request,
+                     ::Kuser::LoginResponse *response,
+                     ::google::protobuf::Closure *done);
+  virtual void Register(::PROTOBUF_NAMESPACE_ID::RpcController *controller,
+                        const ::Kuser::RegisterRequest *request,
+                        ::Kuser::RegisterResponse *response,
+                        ::google::protobuf::Closure *done);
 
   // implements Service ----------------------------------------------
 
-  const ::PROTOBUF_NAMESPACE_ID::ServiceDescriptor* GetDescriptor();
-  void CallMethod(const ::PROTOBUF_NAMESPACE_ID::MethodDescriptor* method,
-                  ::PROTOBUF_NAMESPACE_ID::RpcController* controller,
-                  const ::PROTOBUF_NAMESPACE_ID::Message* request,
-                  ::PROTOBUF_NAMESPACE_ID::Message* response,
-                  ::google::protobuf::Closure* done);
-  const ::PROTOBUF_NAMESPACE_ID::Message& GetRequestPrototype(
-    const ::PROTOBUF_NAMESPACE_ID::MethodDescriptor* method) const;
-  const ::PROTOBUF_NAMESPACE_ID::Message& GetResponsePrototype(
-    const ::PROTOBUF_NAMESPACE_ID::MethodDescriptor* method) const;
+  const ::PROTOBUF_NAMESPACE_ID::ServiceDescriptor *GetDescriptor();
+  void CallMethod(const ::PROTOBUF_NAMESPACE_ID::MethodDescriptor *method,
+                  ::PROTOBUF_NAMESPACE_ID::RpcController *controller,
+                  const ::PROTOBUF_NAMESPACE_ID::Message *request,
+                  ::PROTOBUF_NAMESPACE_ID::Message *response,
+                  ::google::protobuf::Closure *done);
+  const ::PROTOBUF_NAMESPACE_ID::Message &GetRequestPrototype(
+      const ::PROTOBUF_NAMESPACE_ID::MethodDescriptor *method) const;
+  const ::PROTOBUF_NAMESPACE_ID::Message &GetResponsePrototype(
+      const ::PROTOBUF_NAMESPACE_ID::MethodDescriptor *method) const;
 
- private:
+private:
   GOOGLE_DISALLOW_EVIL_CONSTRUCTORS(UserServiceRpc);
 };
 
 class UserServiceRpc_Stub : public UserServiceRpc {
- public:
-  UserServiceRpc_Stub(::PROTOBUF_NAMESPACE_ID::RpcChannel* channel);
-  UserServiceRpc_Stub(::PROTOBUF_NAMESPACE_ID::RpcChannel* channel,
-                   ::PROTOBUF_NAMESPACE_ID::Service::ChannelOwnership ownership);
+public:
+  UserServiceRpc_Stub(::PROTOBUF_NAMESPACE_ID::RpcChannel *channel);
+  UserServiceRpc_Stub(
+      ::PROTOBUF_NAMESPACE_ID::RpcChannel *channel,
+      ::PROTOBUF_NAMESPACE_ID::Service::ChannelOwnership ownership);
   ~UserServiceRpc_Stub();
 
-  inline ::PROTOBUF_NAMESPACE_ID::RpcChannel* channel() { return channel_; }
+  inline ::PROTOBUF_NAMESPACE_ID::RpcChannel *channel() { return channel_; }
 
   // implements UserServiceRpc ------------------------------------------
 
-  void Login(::PROTOBUF_NAMESPACE_ID::RpcController* controller,
-                       const ::Kuser::LoginRequest* request,
-                       ::Kuser::LoginResponse* response,
-                       ::google::protobuf::Closure* done);
-  void Register(::PROTOBUF_NAMESPACE_ID::RpcController* controller,
-                       const ::Kuser::RegisterRequest* request,
-                       ::Kuser::RegisterResponse* response,
-                       ::google::protobuf::Closure* done);
- private:
-  ::PROTOBUF_NAMESPACE_ID::RpcChannel* channel_;
+  void Login(::PROTOBUF_NAMESPACE_ID::RpcController *controller,
+             const ::Kuser::LoginRequest *request,
+             ::Kuser::LoginResponse *response,
+             ::google::protobuf::Closure *done);
+  void Register(::PROTOBUF_NAMESPACE_ID::RpcController *controller,
+                const ::Kuser::RegisterRequest *request,
+                ::Kuser::RegisterResponse *response,
+                ::google::protobuf::Closure *done);
+
+private:
+  ::PROTOBUF_NAMESPACE_ID::RpcChannel *channel_;
   bool owns_channel_;
   GOOGLE_DISALLOW_EVIL_CONSTRUCTORS(UserServiceRpc_Stub);
 };
 
-
 // ===================================================================
-
 
 // ===================================================================
 
 #ifdef __GNUC__
-  #pragma GCC diagnostic push
-  #pragma GCC diagnostic ignored "-Wstrict-aliasing"
-#endif  // __GNUC__
+#pragma GCC diagnostic push
+#pragma GCC diagnostic ignored "-Wstrict-aliasing"
+#endif // __GNUC__
 // ResultCode
 
 // int32 errcode = 1;
-inline void ResultCode::clear_errcode() {
-  _impl_.errcode_ = 0;
-}
-inline int32_t ResultCode::_internal_errcode() const {
-  return _impl_.errcode_;
-}
+inline void ResultCode::clear_errcode() { _impl_.errcode_ = 0; }
+inline int32_t ResultCode::_internal_errcode() const { return _impl_.errcode_; }
 inline int32_t ResultCode::errcode() const {
   // @@protoc_insertion_point(field_get:Kuser.ResultCode.errcode)
   return _internal_errcode();
 }
 inline void ResultCode::_internal_set_errcode(int32_t value) {
-  
+
   _impl_.errcode_ = value;
 }
 inline void ResultCode::set_errcode(int32_t value) {
@@ -1019,45 +1112,43 @@ inline void ResultCode::set_errcode(int32_t value) {
 }
 
 // bytes errmsg = 2;
-inline void ResultCode::clear_errmsg() {
-  _impl_.errmsg_.ClearToEmpty();
-}
-inline const std::string& ResultCode::errmsg() const {
+inline void ResultCode::clear_errmsg() { _impl_.errmsg_.ClearToEmpty(); }
+inline const std::string &ResultCode::errmsg() const {
   // @@protoc_insertion_point(field_get:Kuser.ResultCode.errmsg)
   return _internal_errmsg();
 }
 template <typename ArgT0, typename... ArgT>
-inline PROTOBUF_ALWAYS_INLINE
-void ResultCode::set_errmsg(ArgT0&& arg0, ArgT... args) {
- 
- _impl_.errmsg_.SetBytes(static_cast<ArgT0 &&>(arg0), args..., GetArenaForAllocation());
+inline PROTOBUF_ALWAYS_INLINE void ResultCode::set_errmsg(ArgT0 &&arg0,
+                                                          ArgT... args) {
+
+  _impl_.errmsg_.SetBytes(static_cast<ArgT0 &&>(arg0), args...,
+                          GetArenaForAllocation());
   // @@protoc_insertion_point(field_set:Kuser.ResultCode.errmsg)
 }
-inline std::string* ResultCode::mutable_errmsg() {
-  std::string* _s = _internal_mutable_errmsg();
+inline std::string *ResultCode::mutable_errmsg() {
+  std::string *_s = _internal_mutable_errmsg();
   // @@protoc_insertion_point(field_mutable:Kuser.ResultCode.errmsg)
   return _s;
 }
-inline const std::string& ResultCode::_internal_errmsg() const {
+inline const std::string &ResultCode::_internal_errmsg() const {
   return _impl_.errmsg_.Get();
 }
-inline void ResultCode::_internal_set_errmsg(const std::string& value) {
-  
+inline void ResultCode::_internal_set_errmsg(const std::string &value) {
+
   _impl_.errmsg_.Set(value, GetArenaForAllocation());
 }
-inline std::string* ResultCode::_internal_mutable_errmsg() {
-  
+inline std::string *ResultCode::_internal_mutable_errmsg() {
+
   return _impl_.errmsg_.Mutable(GetArenaForAllocation());
 }
-inline std::string* ResultCode::release_errmsg() {
+inline std::string *ResultCode::release_errmsg() {
   // @@protoc_insertion_point(field_release:Kuser.ResultCode.errmsg)
   return _impl_.errmsg_.Release();
 }
-inline void ResultCode::set_allocated_errmsg(std::string* errmsg) {
+inline void ResultCode::set_allocated_errmsg(std::string *errmsg) {
   if (errmsg != nullptr) {
-    
+
   } else {
-    
   }
   _impl_.errmsg_.SetAllocated(errmsg, GetArenaForAllocation());
 #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
@@ -1073,45 +1164,43 @@ inline void ResultCode::set_allocated_errmsg(std::string* errmsg) {
 // LoginRequest
 
 // bytes name = 1;
-inline void LoginRequest::clear_name() {
-  _impl_.name_.ClearToEmpty();
-}
-inline const std::string& LoginRequest::name() const {
+inline void LoginRequest::clear_name() { _impl_.name_.ClearToEmpty(); }
+inline const std::string &LoginRequest::name() const {
   // @@protoc_insertion_point(field_get:Kuser.LoginRequest.name)
   return _internal_name();
 }
 template <typename ArgT0, typename... ArgT>
-inline PROTOBUF_ALWAYS_INLINE
-void LoginRequest::set_name(ArgT0&& arg0, ArgT... args) {
- 
- _impl_.name_.SetBytes(static_cast<ArgT0 &&>(arg0), args..., GetArenaForAllocation());
+inline PROTOBUF_ALWAYS_INLINE void LoginRequest::set_name(ArgT0 &&arg0,
+                                                          ArgT... args) {
+
+  _impl_.name_.SetBytes(static_cast<ArgT0 &&>(arg0), args...,
+                        GetArenaForAllocation());
   // @@protoc_insertion_point(field_set:Kuser.LoginRequest.name)
 }
-inline std::string* LoginRequest::mutable_name() {
-  std::string* _s = _internal_mutable_name();
+inline std::string *LoginRequest::mutable_name() {
+  std::string *_s = _internal_mutable_name();
   // @@protoc_insertion_point(field_mutable:Kuser.LoginRequest.name)
   return _s;
 }
-inline const std::string& LoginRequest::_internal_name() const {
+inline const std::string &LoginRequest::_internal_name() const {
   return _impl_.name_.Get();
 }
-inline void LoginRequest::_internal_set_name(const std::string& value) {
-  
+inline void LoginRequest::_internal_set_name(const std::string &value) {
+
   _impl_.name_.Set(value, GetArenaForAllocation());
 }
-inline std::string* LoginRequest::_internal_mutable_name() {
-  
+inline std::string *LoginRequest::_internal_mutable_name() {
+
   return _impl_.name_.Mutable(GetArenaForAllocation());
 }
-inline std::string* LoginRequest::release_name() {
+inline std::string *LoginRequest::release_name() {
   // @@protoc_insertion_point(field_release:Kuser.LoginRequest.name)
   return _impl_.name_.Release();
 }
-inline void LoginRequest::set_allocated_name(std::string* name) {
+inline void LoginRequest::set_allocated_name(std::string *name) {
   if (name != nullptr) {
-    
+
   } else {
-    
   }
   _impl_.name_.SetAllocated(name, GetArenaForAllocation());
 #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
@@ -1123,45 +1212,43 @@ inline void LoginRequest::set_allocated_name(std::string* name) {
 }
 
 // bytes pwd = 2;
-inline void LoginRequest::clear_pwd() {
-  _impl_.pwd_.ClearToEmpty();
-}
-inline const std::string& LoginRequest::pwd() const {
+inline void LoginRequest::clear_pwd() { _impl_.pwd_.ClearToEmpty(); }
+inline const std::string &LoginRequest::pwd() const {
   // @@protoc_insertion_point(field_get:Kuser.LoginRequest.pwd)
   return _internal_pwd();
 }
 template <typename ArgT0, typename... ArgT>
-inline PROTOBUF_ALWAYS_INLINE
-void LoginRequest::set_pwd(ArgT0&& arg0, ArgT... args) {
- 
- _impl_.pwd_.SetBytes(static_cast<ArgT0 &&>(arg0), args..., GetArenaForAllocation());
+inline PROTOBUF_ALWAYS_INLINE void LoginRequest::set_pwd(ArgT0 &&arg0,
+                                                         ArgT... args) {
+
+  _impl_.pwd_.SetBytes(static_cast<ArgT0 &&>(arg0), args...,
+                       GetArenaForAllocation());
   // @@protoc_insertion_point(field_set:Kuser.LoginRequest.pwd)
 }
-inline std::string* LoginRequest::mutable_pwd() {
-  std::string* _s = _internal_mutable_pwd();
+inline std::string *LoginRequest::mutable_pwd() {
+  std::string *_s = _internal_mutable_pwd();
   // @@protoc_insertion_point(field_mutable:Kuser.LoginRequest.pwd)
   return _s;
 }
-inline const std::string& LoginRequest::_internal_pwd() const {
+inline const std::string &LoginRequest::_internal_pwd() const {
   return _impl_.pwd_.Get();
 }
-inline void LoginRequest::_internal_set_pwd(const std::string& value) {
-  
+inline void LoginRequest::_internal_set_pwd(const std::string &value) {
+
   _impl_.pwd_.Set(value, GetArenaForAllocation());
 }
-inline std::string* LoginRequest::_internal_mutable_pwd() {
-  
+inline std::string *LoginRequest::_internal_mutable_pwd() {
+
   return _impl_.pwd_.Mutable(GetArenaForAllocation());
 }
-inline std::string* LoginRequest::release_pwd() {
+inline std::string *LoginRequest::release_pwd() {
   // @@protoc_insertion_point(field_release:Kuser.LoginRequest.pwd)
   return _impl_.pwd_.Release();
 }
-inline void LoginRequest::set_allocated_pwd(std::string* pwd) {
+inline void LoginRequest::set_allocated_pwd(std::string *pwd) {
   if (pwd != nullptr) {
-    
+
   } else {
-    
   }
   _impl_.pwd_.SetAllocated(pwd, GetArenaForAllocation());
 #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
@@ -1180,105 +1267,101 @@ inline void LoginRequest::set_allocated_pwd(std::string* pwd) {
 inline bool LoginResponse::_internal_has_result() const {
   return this != internal_default_instance() && _impl_.result_ != nullptr;
 }
-inline bool LoginResponse::has_result() const {
-  return _internal_has_result();
-}
+inline bool LoginResponse::has_result() const { return _internal_has_result(); }
 inline void LoginResponse::clear_result() {
   if (GetArenaForAllocation() == nullptr && _impl_.result_ != nullptr) {
     delete _impl_.result_;
   }
   _impl_.result_ = nullptr;
 }
-inline const ::Kuser::ResultCode& LoginResponse::_internal_result() const {
-  const ::Kuser::ResultCode* p = _impl_.result_;
-  return p != nullptr ? *p : reinterpret_cast<const ::Kuser::ResultCode&>(
-      ::Kuser::_ResultCode_default_instance_);
+inline const ::Kuser::ResultCode &LoginResponse::_internal_result() const {
+  const ::Kuser::ResultCode *p = _impl_.result_;
+  return p != nullptr ? *p
+                      : reinterpret_cast<const ::Kuser::ResultCode &>(
+                            ::Kuser::_ResultCode_default_instance_);
 }
-inline const ::Kuser::ResultCode& LoginResponse::result() const {
+inline const ::Kuser::ResultCode &LoginResponse::result() const {
   // @@protoc_insertion_point(field_get:Kuser.LoginResponse.result)
   return _internal_result();
 }
-inline void LoginResponse::unsafe_arena_set_allocated_result(
-    ::Kuser::ResultCode* result) {
+inline void
+LoginResponse::unsafe_arena_set_allocated_result(::Kuser::ResultCode *result) {
   if (GetArenaForAllocation() == nullptr) {
-    delete reinterpret_cast<::PROTOBUF_NAMESPACE_ID::MessageLite*>(_impl_.result_);
+    delete reinterpret_cast<::PROTOBUF_NAMESPACE_ID::MessageLite *>(
+        _impl_.result_);
   }
   _impl_.result_ = result;
   if (result) {
-    
+
   } else {
-    
   }
   // @@protoc_insertion_point(field_unsafe_arena_set_allocated:Kuser.LoginResponse.result)
 }
-inline ::Kuser::ResultCode* LoginResponse::release_result() {
-  
-  ::Kuser::ResultCode* temp = _impl_.result_;
+inline ::Kuser::ResultCode *LoginResponse::release_result() {
+
+  ::Kuser::ResultCode *temp = _impl_.result_;
   _impl_.result_ = nullptr;
 #ifdef PROTOBUF_FORCE_COPY_IN_RELEASE
-  auto* old =  reinterpret_cast<::PROTOBUF_NAMESPACE_ID::MessageLite*>(temp);
+  auto *old = reinterpret_cast<::PROTOBUF_NAMESPACE_ID::MessageLite *>(temp);
   temp = ::PROTOBUF_NAMESPACE_ID::internal::DuplicateIfNonNull(temp);
-  if (GetArenaForAllocation() == nullptr) { delete old; }
+  if (GetArenaForAllocation() == nullptr) {
+    delete old;
+  }
 #else  // PROTOBUF_FORCE_COPY_IN_RELEASE
   if (GetArenaForAllocation() != nullptr) {
     temp = ::PROTOBUF_NAMESPACE_ID::internal::DuplicateIfNonNull(temp);
   }
-#endif  // !PROTOBUF_FORCE_COPY_IN_RELEASE
+#endif // !PROTOBUF_FORCE_COPY_IN_RELEASE
   return temp;
 }
-inline ::Kuser::ResultCode* LoginResponse::unsafe_arena_release_result() {
+inline ::Kuser::ResultCode *LoginResponse::unsafe_arena_release_result() {
   // @@protoc_insertion_point(field_release:Kuser.LoginResponse.result)
-  
-  ::Kuser::ResultCode* temp = _impl_.result_;
+
+  ::Kuser::ResultCode *temp = _impl_.result_;
   _impl_.result_ = nullptr;
   return temp;
 }
-inline ::Kuser::ResultCode* LoginResponse::_internal_mutable_result() {
-  
+inline ::Kuser::ResultCode *LoginResponse::_internal_mutable_result() {
+
   if (_impl_.result_ == nullptr) {
-    auto* p = CreateMaybeMessage<::Kuser::ResultCode>(GetArenaForAllocation());
+    auto *p = CreateMaybeMessage<::Kuser::ResultCode>(GetArenaForAllocation());
     _impl_.result_ = p;
   }
   return _impl_.result_;
 }
-inline ::Kuser::ResultCode* LoginResponse::mutable_result() {
-  ::Kuser::ResultCode* _msg = _internal_mutable_result();
+inline ::Kuser::ResultCode *LoginResponse::mutable_result() {
+  ::Kuser::ResultCode *_msg = _internal_mutable_result();
   // @@protoc_insertion_point(field_mutable:Kuser.LoginResponse.result)
   return _msg;
 }
-inline void LoginResponse::set_allocated_result(::Kuser::ResultCode* result) {
-  ::PROTOBUF_NAMESPACE_ID::Arena* message_arena = GetArenaForAllocation();
+inline void LoginResponse::set_allocated_result(::Kuser::ResultCode *result) {
+  ::PROTOBUF_NAMESPACE_ID::Arena *message_arena = GetArenaForAllocation();
   if (message_arena == nullptr) {
     delete _impl_.result_;
   }
   if (result) {
-    ::PROTOBUF_NAMESPACE_ID::Arena* submessage_arena =
+    ::PROTOBUF_NAMESPACE_ID::Arena *submessage_arena =
         ::PROTOBUF_NAMESPACE_ID::Arena::InternalGetOwningArena(result);
     if (message_arena != submessage_arena) {
       result = ::PROTOBUF_NAMESPACE_ID::internal::GetOwnedMessage(
           message_arena, result, submessage_arena);
     }
-    
+
   } else {
-    
   }
   _impl_.result_ = result;
   // @@protoc_insertion_point(field_set_allocated:Kuser.LoginResponse.result)
 }
 
 // bool success = 2;
-inline void LoginResponse::clear_success() {
-  _impl_.success_ = false;
-}
-inline bool LoginResponse::_internal_success() const {
-  return _impl_.success_;
-}
+inline void LoginResponse::clear_success() { _impl_.success_ = false; }
+inline bool LoginResponse::_internal_success() const { return _impl_.success_; }
 inline bool LoginResponse::success() const {
   // @@protoc_insertion_point(field_get:Kuser.LoginResponse.success)
   return _internal_success();
 }
 inline void LoginResponse::_internal_set_success(bool value) {
-  
+
   _impl_.success_ = value;
 }
 inline void LoginResponse::set_success(bool value) {
@@ -1291,18 +1374,14 @@ inline void LoginResponse::set_success(bool value) {
 // RegisterRequest
 
 // uint32 id = 1;
-inline void RegisterRequest::clear_id() {
-  _impl_.id_ = 0u;
-}
-inline uint32_t RegisterRequest::_internal_id() const {
-  return _impl_.id_;
-}
+inline void RegisterRequest::clear_id() { _impl_.id_ = 0u; }
+inline uint32_t RegisterRequest::_internal_id() const { return _impl_.id_; }
 inline uint32_t RegisterRequest::id() const {
   // @@protoc_insertion_point(field_get:Kuser.RegisterRequest.id)
   return _internal_id();
 }
 inline void RegisterRequest::_internal_set_id(uint32_t value) {
-  
+
   _impl_.id_ = value;
 }
 inline void RegisterRequest::set_id(uint32_t value) {
@@ -1311,45 +1390,43 @@ inline void RegisterRequest::set_id(uint32_t value) {
 }
 
 // bytes name = 2;
-inline void RegisterRequest::clear_name() {
-  _impl_.name_.ClearToEmpty();
-}
-inline const std::string& RegisterRequest::name() const {
+inline void RegisterRequest::clear_name() { _impl_.name_.ClearToEmpty(); }
+inline const std::string &RegisterRequest::name() const {
   // @@protoc_insertion_point(field_get:Kuser.RegisterRequest.name)
   return _internal_name();
 }
 template <typename ArgT0, typename... ArgT>
-inline PROTOBUF_ALWAYS_INLINE
-void RegisterRequest::set_name(ArgT0&& arg0, ArgT... args) {
- 
- _impl_.name_.SetBytes(static_cast<ArgT0 &&>(arg0), args..., GetArenaForAllocation());
+inline PROTOBUF_ALWAYS_INLINE void RegisterRequest::set_name(ArgT0 &&arg0,
+                                                             ArgT... args) {
+
+  _impl_.name_.SetBytes(static_cast<ArgT0 &&>(arg0), args...,
+                        GetArenaForAllocation());
   // @@protoc_insertion_point(field_set:Kuser.RegisterRequest.name)
 }
-inline std::string* RegisterRequest::mutable_name() {
-  std::string* _s = _internal_mutable_name();
+inline std::string *RegisterRequest::mutable_name() {
+  std::string *_s = _internal_mutable_name();
   // @@protoc_insertion_point(field_mutable:Kuser.RegisterRequest.name)
   return _s;
 }
-inline const std::string& RegisterRequest::_internal_name() const {
+inline const std::string &RegisterRequest::_internal_name() const {
   return _impl_.name_.Get();
 }
-inline void RegisterRequest::_internal_set_name(const std::string& value) {
-  
+inline void RegisterRequest::_internal_set_name(const std::string &value) {
+
   _impl_.name_.Set(value, GetArenaForAllocation());
 }
-inline std::string* RegisterRequest::_internal_mutable_name() {
-  
+inline std::string *RegisterRequest::_internal_mutable_name() {
+
   return _impl_.name_.Mutable(GetArenaForAllocation());
 }
-inline std::string* RegisterRequest::release_name() {
+inline std::string *RegisterRequest::release_name() {
   // @@protoc_insertion_point(field_release:Kuser.RegisterRequest.name)
   return _impl_.name_.Release();
 }
-inline void RegisterRequest::set_allocated_name(std::string* name) {
+inline void RegisterRequest::set_allocated_name(std::string *name) {
   if (name != nullptr) {
-    
+
   } else {
-    
   }
   _impl_.name_.SetAllocated(name, GetArenaForAllocation());
 #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
@@ -1361,45 +1438,43 @@ inline void RegisterRequest::set_allocated_name(std::string* name) {
 }
 
 // bytes pwd = 3;
-inline void RegisterRequest::clear_pwd() {
-  _impl_.pwd_.ClearToEmpty();
-}
-inline const std::string& RegisterRequest::pwd() const {
+inline void RegisterRequest::clear_pwd() { _impl_.pwd_.ClearToEmpty(); }
+inline const std::string &RegisterRequest::pwd() const {
   // @@protoc_insertion_point(field_get:Kuser.RegisterRequest.pwd)
   return _internal_pwd();
 }
 template <typename ArgT0, typename... ArgT>
-inline PROTOBUF_ALWAYS_INLINE
-void RegisterRequest::set_pwd(ArgT0&& arg0, ArgT... args) {
- 
- _impl_.pwd_.SetBytes(static_cast<ArgT0 &&>(arg0), args..., GetArenaForAllocation());
+inline PROTOBUF_ALWAYS_INLINE void RegisterRequest::set_pwd(ArgT0 &&arg0,
+                                                            ArgT... args) {
+
+  _impl_.pwd_.SetBytes(static_cast<ArgT0 &&>(arg0), args...,
+                       GetArenaForAllocation());
   // @@protoc_insertion_point(field_set:Kuser.RegisterRequest.pwd)
 }
-inline std::string* RegisterRequest::mutable_pwd() {
-  std::string* _s = _internal_mutable_pwd();
+inline std::string *RegisterRequest::mutable_pwd() {
+  std::string *_s = _internal_mutable_pwd();
   // @@protoc_insertion_point(field_mutable:Kuser.RegisterRequest.pwd)
   return _s;
 }
-inline const std::string& RegisterRequest::_internal_pwd() const {
+inline const std::string &RegisterRequest::_internal_pwd() const {
   return _impl_.pwd_.Get();
 }
-inline void RegisterRequest::_internal_set_pwd(const std::string& value) {
-  
+inline void RegisterRequest::_internal_set_pwd(const std::string &value) {
+
   _impl_.pwd_.Set(value, GetArenaForAllocation());
 }
-inline std::string* RegisterRequest::_internal_mutable_pwd() {
-  
+inline std::string *RegisterRequest::_internal_mutable_pwd() {
+
   return _impl_.pwd_.Mutable(GetArenaForAllocation());
 }
-inline std::string* RegisterRequest::release_pwd() {
+inline std::string *RegisterRequest::release_pwd() {
   // @@protoc_insertion_point(field_release:Kuser.RegisterRequest.pwd)
   return _impl_.pwd_.Release();
 }
-inline void RegisterRequest::set_allocated_pwd(std::string* pwd) {
+inline void RegisterRequest::set_allocated_pwd(std::string *pwd) {
   if (pwd != nullptr) {
-    
+
   } else {
-    
   }
   _impl_.pwd_.SetAllocated(pwd, GetArenaForAllocation());
 #ifdef PROTOBUF_FORCE_COPY_DEFAULT_STRING
@@ -1427,87 +1502,88 @@ inline void RegisterResponse::clear_result() {
   }
   _impl_.result_ = nullptr;
 }
-inline const ::Kuser::ResultCode& RegisterResponse::_internal_result() const {
-  const ::Kuser::ResultCode* p = _impl_.result_;
-  return p != nullptr ? *p : reinterpret_cast<const ::Kuser::ResultCode&>(
-      ::Kuser::_ResultCode_default_instance_);
+inline const ::Kuser::ResultCode &RegisterResponse::_internal_result() const {
+  const ::Kuser::ResultCode *p = _impl_.result_;
+  return p != nullptr ? *p
+                      : reinterpret_cast<const ::Kuser::ResultCode &>(
+                            ::Kuser::_ResultCode_default_instance_);
 }
-inline const ::Kuser::ResultCode& RegisterResponse::result() const {
+inline const ::Kuser::ResultCode &RegisterResponse::result() const {
   // @@protoc_insertion_point(field_get:Kuser.RegisterResponse.result)
   return _internal_result();
 }
 inline void RegisterResponse::unsafe_arena_set_allocated_result(
-    ::Kuser::ResultCode* result) {
+    ::Kuser::ResultCode *result) {
   if (GetArenaForAllocation() == nullptr) {
-    delete reinterpret_cast<::PROTOBUF_NAMESPACE_ID::MessageLite*>(_impl_.result_);
+    delete reinterpret_cast<::PROTOBUF_NAMESPACE_ID::MessageLite *>(
+        _impl_.result_);
   }
   _impl_.result_ = result;
   if (result) {
-    
+
   } else {
-    
   }
   // @@protoc_insertion_point(field_unsafe_arena_set_allocated:Kuser.RegisterResponse.result)
 }
-inline ::Kuser::ResultCode* RegisterResponse::release_result() {
-  
-  ::Kuser::ResultCode* temp = _impl_.result_;
+inline ::Kuser::ResultCode *RegisterResponse::release_result() {
+
+  ::Kuser::ResultCode *temp = _impl_.result_;
   _impl_.result_ = nullptr;
 #ifdef PROTOBUF_FORCE_COPY_IN_RELEASE
-  auto* old =  reinterpret_cast<::PROTOBUF_NAMESPACE_ID::MessageLite*>(temp);
+  auto *old = reinterpret_cast<::PROTOBUF_NAMESPACE_ID::MessageLite *>(temp);
   temp = ::PROTOBUF_NAMESPACE_ID::internal::DuplicateIfNonNull(temp);
-  if (GetArenaForAllocation() == nullptr) { delete old; }
+  if (GetArenaForAllocation() == nullptr) {
+    delete old;
+  }
 #else  // PROTOBUF_FORCE_COPY_IN_RELEASE
   if (GetArenaForAllocation() != nullptr) {
     temp = ::PROTOBUF_NAMESPACE_ID::internal::DuplicateIfNonNull(temp);
   }
-#endif  // !PROTOBUF_FORCE_COPY_IN_RELEASE
+#endif // !PROTOBUF_FORCE_COPY_IN_RELEASE
   return temp;
 }
-inline ::Kuser::ResultCode* RegisterResponse::unsafe_arena_release_result() {
+inline ::Kuser::ResultCode *RegisterResponse::unsafe_arena_release_result() {
   // @@protoc_insertion_point(field_release:Kuser.RegisterResponse.result)
-  
-  ::Kuser::ResultCode* temp = _impl_.result_;
+
+  ::Kuser::ResultCode *temp = _impl_.result_;
   _impl_.result_ = nullptr;
   return temp;
 }
-inline ::Kuser::ResultCode* RegisterResponse::_internal_mutable_result() {
-  
+inline ::Kuser::ResultCode *RegisterResponse::_internal_mutable_result() {
+
   if (_impl_.result_ == nullptr) {
-    auto* p = CreateMaybeMessage<::Kuser::ResultCode>(GetArenaForAllocation());
+    auto *p = CreateMaybeMessage<::Kuser::ResultCode>(GetArenaForAllocation());
     _impl_.result_ = p;
   }
   return _impl_.result_;
 }
-inline ::Kuser::ResultCode* RegisterResponse::mutable_result() {
-  ::Kuser::ResultCode* _msg = _internal_mutable_result();
+inline ::Kuser::ResultCode *RegisterResponse::mutable_result() {
+  ::Kuser::ResultCode *_msg = _internal_mutable_result();
   // @@protoc_insertion_point(field_mutable:Kuser.RegisterResponse.result)
   return _msg;
 }
-inline void RegisterResponse::set_allocated_result(::Kuser::ResultCode* result) {
-  ::PROTOBUF_NAMESPACE_ID::Arena* message_arena = GetArenaForAllocation();
+inline void
+RegisterResponse::set_allocated_result(::Kuser::ResultCode *result) {
+  ::PROTOBUF_NAMESPACE_ID::Arena *message_arena = GetArenaForAllocation();
   if (message_arena == nullptr) {
     delete _impl_.result_;
   }
   if (result) {
-    ::PROTOBUF_NAMESPACE_ID::Arena* submessage_arena =
+    ::PROTOBUF_NAMESPACE_ID::Arena *submessage_arena =
         ::PROTOBUF_NAMESPACE_ID::Arena::InternalGetOwningArena(result);
     if (message_arena != submessage_arena) {
       result = ::PROTOBUF_NAMESPACE_ID::internal::GetOwnedMessage(
           message_arena, result, submessage_arena);
     }
-    
+
   } else {
-    
   }
   _impl_.result_ = result;
   // @@protoc_insertion_point(field_set_allocated:Kuser.RegisterResponse.result)
 }
 
 // bool success = 2;
-inline void RegisterResponse::clear_success() {
-  _impl_.success_ = false;
-}
+inline void RegisterResponse::clear_success() { _impl_.success_ = false; }
 inline bool RegisterResponse::_internal_success() const {
   return _impl_.success_;
 }
@@ -1516,7 +1592,7 @@ inline bool RegisterResponse::success() const {
   return _internal_success();
 }
 inline void RegisterResponse::_internal_set_success(bool value) {
-  
+
   _impl_.success_ = value;
 }
 inline void RegisterResponse::set_success(bool value) {
@@ -1525,8 +1601,8 @@ inline void RegisterResponse::set_success(bool value) {
 }
 
 #ifdef __GNUC__
-  #pragma GCC diagnostic pop
-#endif  // __GNUC__
+#pragma GCC diagnostic pop
+#endif // __GNUC__
 // -------------------------------------------------------------------
 
 // -------------------------------------------------------------------
@@ -1534,13 +1610,12 @@ inline void RegisterResponse::set_success(bool value) {
 // -------------------------------------------------------------------
 
 // -------------------------------------------------------------------
-
 
 // @@protoc_insertion_point(namespace_scope)
 
-}  // namespace Kuser
+} // namespace Kuser
 
 // @@protoc_insertion_point(global_scope)
 
 #include <google/protobuf/port_undef.inc>
-#endif  // GOOGLE_PROTOBUF_INCLUDED_GOOGLE_PROTOBUF_INCLUDED_user_2eproto
+#endif // GOOGLE_PROTOBUF_INCLUDED_GOOGLE_PROTOBUF_INCLUDED_user_2eproto

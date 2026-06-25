@@ -1,36 +1,81 @@
+// ============================================================================
+// user.proto — 用户服务的 Protobuf 定义（示例）
+// ============================================================================
+//
+// 【这个文件是什么？】
+//   这是 RPC 示例的用户服务接口定义。定义了：
+//     1. 数据结构（请求/响应的字段）
+//     2. RPC 服务接口（有哪些方法，每个方法的参数和返回值）
+//
+// 【生成的 C++ 文件】
+//   protoc user.proto --cpp_out=./
+//   会生成：user.pb.h 和 user.pb.cc
+//     其中包含：
+//       - 消息类（LoginRequest, LoginResponse, ...）
+//       - 服务基类 UserServiceRpc（服务端继承它实现业务逻辑）
+//       - 客户端桩 UserServiceRpc_Stub（客户端用它发起远程调用）
+//
+// 【编译命令（需要 protoc 编译器）】
+//   protoc --cpp_out=./ user.proto
+//
+// 【Proto3 语法要点】
+//   - syntax = "proto3": 使用 proto3 语法（简化版，比 proto2 更友好）
+//   - message: 定义数据结构（类似 C++ 的 struct）
+//   - service: 定义 RPC 接口（类似 C++ 的纯虚类）
+//   - = 1, = 2, = 3: 字段编号（用于二进制编码，不能随便改）
+//   - bytes vs string: bytes 不限编码（binary），string 必须是 UTF-8
+//
+
 syntax = "proto3";
 
-package Kuser;
+package Kuser;  // C++ 命名空间，生成的代码在 namespace Kuser {} 中
 
-option cc_generic_services = true;
+// ----- 通用数据结构 -----
 
+// 调用结果（嵌套在响应消息中）
 message ResultCode {
-    int32 errcode = 1;
-    bytes errmsg = 2;
+    int32 errcode = 1;   // 错误码，0=成功，非0=失败
+    bytes errmsg  = 2;   // 错误描述信息
 }
 
+// ----- 用户服务的数据结构 -----
+
+// 登录请求
 message LoginRequest {
-    bytes name = 1;
-    bytes pwd = 2;
+    bytes name = 1;  // 用户名
+    bytes pwd  = 2;  // 密码
 }
 
+// 登录响应
 message LoginResponse {
-    ResultCode result = 1;
-    bool success = 2;
+    ResultCode result = 1;   // 调用结果（错误码 + 错误信息）
+    bool success      = 2;   // 登录是否成功
 }
 
+// 注册请求
 message RegisterRequest {
-    uint32 id = 1;
-    bytes name = 2;
-    bytes pwd = 3;
+    uint32 id   = 1;   // 用户 ID
+    bytes  name = 2;   // 用户名
+    bytes  pwd  = 3;   // 密码
 }
 
+// 注册响应
 message RegisterResponse {
-    ResultCode result = 1;
-    bool success = 2;
+    ResultCode result = 1;   // 调用结果
+    bool success      = 2;   // 注册是否成功
 }
 
+// ----- RPC 服务接口定义 -----
+//
+// 这个 service 定义了 UserServiceRpc 有两个远程方法：
+//   Login    : 输入 LoginRequest，返回 LoginResponse
+//   Register : 输入 RegisterRequest，返回 RegisterResponse
+//
+// protoc 编译器会生成：
+//   1. UserServiceRpc 基类      → 服务端继承它实现 Login/Register 逻辑
+//   2. UserServiceRpc_Stub 客户端桩 → 客户端用它发起远程调用
+//
 service UserServiceRpc {
-    rpc Login(LoginRequest) returns (LoginResponse);
-    rpc Register(RegisterRequest) returns (RegisterResponse);
+    rpc Login(LoginRequest)       returns (LoginResponse);       // 登录
+    rpc Register(RegisterRequest) returns (RegisterResponse);    // 注册
 }

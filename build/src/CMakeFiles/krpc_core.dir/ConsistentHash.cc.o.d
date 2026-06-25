@@ -1,7 +1,7 @@
 src/CMakeFiles/krpc_core.dir/ConsistentHash.cc.o: \
- /home/liule/linux代码/Krpc-main/src/ConsistentHash.cc \
+ /home/liule/linux_code/Krpc-main/src/ConsistentHash.cc \
  /usr/include/stdc-predef.h \
- /home/liule/linux代码/Krpc-main/src/include/ConsistentHash.h \
+ /home/liule/linux_code/Krpc-main/src/include/ConsistentHash.h \
  /usr/include/c++/13/vector /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \

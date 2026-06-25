@@ -1,7 +1,7 @@
 src/CMakeFiles/krpc_core.dir/zookeeperutil.cc.o: \
- /home/liule/linux代码/Krpc-main/src/zookeeperutil.cc \
+ /home/liule/linux_code/Krpc-main/src/zookeeperutil.cc \
  /usr/include/stdc-predef.h \
- /home/liule/linux代码/Krpc-main/src/include/zookeeperutil.h \
+ /home/liule/linux_code/Krpc-main/src/include/zookeeperutil.h \
  /usr/include/semaphore.h /usr/include/features.h \
  /usr/include/features-time64.h \
  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
@@ -141,8 +141,8 @@ src/CMakeFiles/krpc_core.dir/zookeeperutil.cc.o: \
  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
  /usr/include/c++/13/bits/charconv.h \
  /usr/include/c++/13/bits/basic_string.tcc \
- /home/liule/linux代码/Krpc-main/src/include/Krpcapplication.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpcconfig.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpcapplication.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpcconfig.h \
  /usr/include/c++/13/unordered_map \
  /usr/include/c++/13/bits/unordered_map.h \
  /usr/include/c++/13/bits/hashtable.h \
@@ -151,7 +151,7 @@ src/CMakeFiles/krpc_core.dir/zookeeperutil.cc.o: \
  /usr/include/c++/13/ext/aligned_buffer.h \
  /usr/include/c++/13/bits/enable_special_members.h \
  /usr/include/c++/13/bits/erase_if.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpcchannel.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpcchannel.h \
  /usr/include/google/protobuf/service.h \
  /usr/include/google/protobuf/stubs/callback.h \
  /usr/include/google/protobuf/stubs/macros.h \
@@ -228,9 +228,9 @@ src/CMakeFiles/krpc_core.dir/zookeeperutil.cc.o: \
  /usr/include/x86_64-linux-gnu/bits/getopt_core.h \
  /usr/include/x86_64-linux-gnu/bits/unistd_ext.h \
  /usr/include/linux/close_range.h \
- /home/liule/linux代码/Krpc-main/src/include/ServiceDiscovery.h \
- /home/liule/linux代码/Krpc-main/src/include/zookeeperutil.h \
- /home/liule/linux代码/Krpc-main/src/include/ConsistentHash.h \
+ /home/liule/linux_code/Krpc-main/src/include/ServiceDiscovery.h \
+ /home/liule/linux_code/Krpc-main/src/include/zookeeperutil.h \
+ /home/liule/linux_code/Krpc-main/src/include/ConsistentHash.h \
  /usr/include/c++/13/shared_mutex /usr/include/c++/13/bits/chrono.h \
  /usr/include/c++/13/ratio /usr/include/c++/13/ctime \
  /usr/include/c++/13/bits/parse_numbers.h \
@@ -249,8 +249,8 @@ src/CMakeFiles/krpc_core.dir/zookeeperutil.cc.o: \
  /usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h \
  /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
  /usr/include/c++/13/mutex /usr/include/c++/13/bits/unique_lock.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpccontroller.h \
- /home/liule/linux代码/Krpc-main/src/include/KrpcLogger.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpccontroller.h \
+ /home/liule/linux_code/Krpc-main/src/include/KrpcLogger.h \
  /usr/include/glog/logging.h /usr/include/c++/13/chrono \
  /usr/include/c++/13/sstream /usr/include/c++/13/bits/sstream.tcc \
  /usr/include/glog/platform.h /usr/include/glog/export.h \

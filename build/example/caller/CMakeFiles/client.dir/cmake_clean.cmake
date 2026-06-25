@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/liule/linux代码/Krpc-main/bin/client"
-  "/home/liule/linux代码/Krpc-main/bin/client.pdb"
+  "/home/liule/linux_code/Krpc-main/bin/client"
+  "/home/liule/linux_code/Krpc-main/bin/client.pdb"
   "CMakeFiles/client.dir/Kclient.cc.o"
   "CMakeFiles/client.dir/Kclient.cc.o.d"
   "CMakeFiles/client.dir/__/user.pb.cc.o"

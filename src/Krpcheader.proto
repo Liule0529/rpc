@@ -1,0 +1,28 @@
+// ============================================================================
+// Krpcheader.proto — RPC 协议头定义（框架的私有协议）
+// ============================================================================
+//
+// 【这个文件是什么？】
+//   这是 Krpc 框架自定义的 RPC 协议头。Protobuf 本身只负责序列化消息体，
+//   不包含"调用哪个服务/方法"的信息。所以我们在请求体前面加一个自定义头。
+//
+// 【生成的 C++ 文件】
+//   protoc Krpcheader.proto --cpp_out=./
+//   会生成：Krpcheader.pb.h 和 Krpcheader.pb.cc
+//
+// 【线上格式】
+//   [total_len 4B][header_len 4B][RpcHeader(序列化)][args(序列化)]
+//                       ↑
+//                 这部分就是这个 proto 定义的内容
+//
+
+syntax = "proto3";
+
+package Krpc;
+
+// RPC 协议头：告诉服务端"我要调哪个服务的哪个方法，参数有多大"
+message RpcHeader {
+    bytes service_name = 1;  // 服务名，如 "UserServiceRpc"
+    bytes method_name  = 2;  // 方法名，如 "Login"
+    uint32 args_size   = 3;  // 序列化后的请求参数长度（字节数）
+}

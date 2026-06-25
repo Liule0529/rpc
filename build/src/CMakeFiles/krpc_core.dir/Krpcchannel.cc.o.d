@@ -1,7 +1,7 @@
 src/CMakeFiles/krpc_core.dir/Krpcchannel.cc.o: \
- /home/liule/linux代码/Krpc-main/src/Krpcchannel.cc \
+ /home/liule/linux_code/Krpc-main/src/Krpcchannel.cc \
  /usr/include/stdc-predef.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpcchannel.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpcchannel.h \
  /usr/include/google/protobuf/service.h /usr/include/c++/13/string \
  /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
@@ -204,8 +204,8 @@ src/CMakeFiles/krpc_core.dir/Krpcchannel.cc.o: \
  /usr/include/x86_64-linux-gnu/bits/getopt_core.h \
  /usr/include/x86_64-linux-gnu/bits/unistd_ext.h \
  /usr/include/linux/close_range.h \
- /home/liule/linux代码/Krpc-main/src/include/ServiceDiscovery.h \
- /home/liule/linux代码/Krpc-main/src/include/zookeeperutil.h \
+ /home/liule/linux_code/Krpc-main/src/include/ServiceDiscovery.h \
+ /home/liule/linux_code/Krpc-main/src/include/zookeeperutil.h \
  /usr/include/semaphore.h /usr/include/x86_64-linux-gnu/bits/semaphore.h \
  /usr/include/zookeeper/zookeeper.h \
  /usr/include/x86_64-linux-gnu/sys/socket.h \
@@ -228,7 +228,7 @@ src/CMakeFiles/krpc_core.dir/Krpcchannel.cc.o: \
  /usr/include/zookeeper/zookeeper_version.h \
  /usr/include/zookeeper/recordio.h \
  /usr/include/zookeeper/zookeeper.jute.h \
- /home/liule/linux代码/Krpc-main/src/include/ConsistentHash.h \
+ /home/liule/linux_code/Krpc-main/src/include/ConsistentHash.h \
  /usr/include/c++/13/shared_mutex /usr/include/c++/13/bits/chrono.h \
  /usr/include/c++/13/ratio /usr/include/c++/13/ctime \
  /usr/include/c++/13/bits/parse_numbers.h \
@@ -247,7 +247,7 @@ src/CMakeFiles/krpc_core.dir/Krpcchannel.cc.o: \
  /usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h \
  /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
  /usr/include/c++/13/mutex /usr/include/c++/13/bits/unique_lock.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpcheader.pb.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpcheader.pb.h \
  /usr/include/google/protobuf/io/coded_stream.h \
  /usr/include/c++/13/climits \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h \
@@ -295,19 +295,19 @@ src/CMakeFiles/krpc_core.dir/Krpcchannel.cc.o: \
  /usr/include/google/protobuf/map.h \
  /usr/include/google/protobuf/map_type_handler.h \
  /usr/include/google/protobuf/extension_set.h /usr/include/c++/13/cassert \
- /home/liule/linux代码/Krpc-main/src/include/Krpcapplication.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpcconfig.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpcchannel.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpccontroller.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpccontroller.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpcapplication.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpcconfig.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpcchannel.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpccontroller.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpccontroller.h \
  /usr/include/arpa/inet.h /usr/include/netinet/in.h \
  /usr/include/x86_64-linux-gnu/bits/in.h \
- /home/liule/linux代码/Krpc-main/src/include/KrpcLogger.h \
+ /home/liule/linux_code/Krpc-main/src/include/KrpcLogger.h \
  /usr/include/glog/logging.h /usr/include/c++/13/chrono \
  /usr/include/c++/13/sstream /usr/include/c++/13/bits/sstream.tcc \
  /usr/include/glog/platform.h /usr/include/glog/export.h \
  /usr/include/inttypes.h /usr/include/gflags/gflags.h \
  /usr/include/gflags/gflags_declare.h /usr/include/gflags/gflags_gflags.h \
  /usr/include/glog/log_severity.h /usr/include/glog/vlog_is_on.h \
- /home/liule/linux代码/Krpc-main/src/include/KrpcConnectPool.h \
- /home/liule/linux代码/Krpc-main/src/include/LockFreeQueue.h
+ /home/liule/linux_code/Krpc-main/src/include/KrpcConnectPool.h \
+ /home/liule/linux_code/Krpc-main/src/include/LockFreeQueue.h

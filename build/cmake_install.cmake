@@ -1,4 +1,4 @@
-# Install script for directory: /home/liule/linux代码/Krpc-main
+# Install script for directory: /home/liule/linux_code/Krpc-main
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -44,8 +44,8 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
-  include("/home/liule/linux代码/Krpc-main/build/src/cmake_install.cmake")
-  include("/home/liule/linux代码/Krpc-main/build/example/cmake_install.cmake")
+  include("/home/liule/linux_code/Krpc-main/build/src/cmake_install.cmake")
+  include("/home/liule/linux_code/Krpc-main/build/example/cmake_install.cmake")
 
 endif()
 
@@ -57,5 +57,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/liule/linux代码/Krpc-main/build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/liule/linux_code/Krpc-main/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

@@ -1,7 +1,7 @@
 src/CMakeFiles/krpc_core.dir/Krpcheader.pb.cc.o: \
- /home/liule/linux代码/Krpc-main/src/Krpcheader.pb.cc \
+ /home/liule/linux_code/Krpc-main/src/Krpcheader.pb.cc \
  /usr/include/stdc-predef.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpcheader.pb.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpcheader.pb.h \
  /usr/include/c++/13/limits \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \

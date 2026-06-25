@@ -1,0 +1,4 @@
+If:
+  PathMatch: .*\.pb\.cc
+Diagnostics:
+  Suppress: '*'

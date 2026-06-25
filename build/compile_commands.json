@@ -1,86 +1,86 @@
 [
 {
-  "directory": "/home/liule/linux代码/Krpc-main/build/src",
-  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux代码/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/ConsistentHash.cc.o -c /home/liule/linux代码/Krpc-main/src/ConsistentHash.cc",
-  "file": "/home/liule/linux代码/Krpc-main/src/ConsistentHash.cc",
+  "directory": "/home/liule/linux_code/Krpc-main/build/src",
+  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux_code/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/ConsistentHash.cc.o -c /home/liule/linux_code/Krpc-main/src/ConsistentHash.cc",
+  "file": "/home/liule/linux_code/Krpc-main/src/ConsistentHash.cc",
   "output": "src/CMakeFiles/krpc_core.dir/ConsistentHash.cc.o"
 },
 {
-  "directory": "/home/liule/linux代码/Krpc-main/build/src",
-  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux代码/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/KrpcConnectPool.cc.o -c /home/liule/linux代码/Krpc-main/src/KrpcConnectPool.cc",
-  "file": "/home/liule/linux代码/Krpc-main/src/KrpcConnectPool.cc",
+  "directory": "/home/liule/linux_code/Krpc-main/build/src",
+  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux_code/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/KrpcConnectPool.cc.o -c /home/liule/linux_code/Krpc-main/src/KrpcConnectPool.cc",
+  "file": "/home/liule/linux_code/Krpc-main/src/KrpcConnectPool.cc",
   "output": "src/CMakeFiles/krpc_core.dir/KrpcConnectPool.cc.o"
 },
 {
-  "directory": "/home/liule/linux代码/Krpc-main/build/src",
-  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux代码/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/Krpcapplication.cc.o -c /home/liule/linux代码/Krpc-main/src/Krpcapplication.cc",
-  "file": "/home/liule/linux代码/Krpc-main/src/Krpcapplication.cc",
+  "directory": "/home/liule/linux_code/Krpc-main/build/src",
+  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux_code/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/Krpcapplication.cc.o -c /home/liule/linux_code/Krpc-main/src/Krpcapplication.cc",
+  "file": "/home/liule/linux_code/Krpc-main/src/Krpcapplication.cc",
   "output": "src/CMakeFiles/krpc_core.dir/Krpcapplication.cc.o"
 },
 {
-  "directory": "/home/liule/linux代码/Krpc-main/build/src",
-  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux代码/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/Krpcchannel.cc.o -c /home/liule/linux代码/Krpc-main/src/Krpcchannel.cc",
-  "file": "/home/liule/linux代码/Krpc-main/src/Krpcchannel.cc",
+  "directory": "/home/liule/linux_code/Krpc-main/build/src",
+  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux_code/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/Krpcchannel.cc.o -c /home/liule/linux_code/Krpc-main/src/Krpcchannel.cc",
+  "file": "/home/liule/linux_code/Krpc-main/src/Krpcchannel.cc",
   "output": "src/CMakeFiles/krpc_core.dir/Krpcchannel.cc.o"
 },
 {
-  "directory": "/home/liule/linux代码/Krpc-main/build/src",
-  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux代码/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/Krpcconfig.cc.o -c /home/liule/linux代码/Krpc-main/src/Krpcconfig.cc",
-  "file": "/home/liule/linux代码/Krpc-main/src/Krpcconfig.cc",
+  "directory": "/home/liule/linux_code/Krpc-main/build/src",
+  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux_code/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/Krpcconfig.cc.o -c /home/liule/linux_code/Krpc-main/src/Krpcconfig.cc",
+  "file": "/home/liule/linux_code/Krpc-main/src/Krpcconfig.cc",
   "output": "src/CMakeFiles/krpc_core.dir/Krpcconfig.cc.o"
 },
 {
-  "directory": "/home/liule/linux代码/Krpc-main/build/src",
-  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux代码/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/Krpccontroller.cc.o -c /home/liule/linux代码/Krpc-main/src/Krpccontroller.cc",
-  "file": "/home/liule/linux代码/Krpc-main/src/Krpccontroller.cc",
+  "directory": "/home/liule/linux_code/Krpc-main/build/src",
+  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux_code/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/Krpccontroller.cc.o -c /home/liule/linux_code/Krpc-main/src/Krpccontroller.cc",
+  "file": "/home/liule/linux_code/Krpc-main/src/Krpccontroller.cc",
   "output": "src/CMakeFiles/krpc_core.dir/Krpccontroller.cc.o"
 },
 {
-  "directory": "/home/liule/linux代码/Krpc-main/build/src",
-  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux代码/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/Krpcheader.pb.cc.o -c /home/liule/linux代码/Krpc-main/src/Krpcheader.pb.cc",
-  "file": "/home/liule/linux代码/Krpc-main/src/Krpcheader.pb.cc",
+  "directory": "/home/liule/linux_code/Krpc-main/build/src",
+  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux_code/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/Krpcheader.pb.cc.o -c /home/liule/linux_code/Krpc-main/src/Krpcheader.pb.cc",
+  "file": "/home/liule/linux_code/Krpc-main/src/Krpcheader.pb.cc",
   "output": "src/CMakeFiles/krpc_core.dir/Krpcheader.pb.cc.o"
 },
 {
-  "directory": "/home/liule/linux代码/Krpc-main/build/src",
-  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux代码/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/Krpcprovider.cc.o -c /home/liule/linux代码/Krpc-main/src/Krpcprovider.cc",
-  "file": "/home/liule/linux代码/Krpc-main/src/Krpcprovider.cc",
+  "directory": "/home/liule/linux_code/Krpc-main/build/src",
+  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux_code/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/Krpcprovider.cc.o -c /home/liule/linux_code/Krpc-main/src/Krpcprovider.cc",
+  "file": "/home/liule/linux_code/Krpc-main/src/Krpcprovider.cc",
   "output": "src/CMakeFiles/krpc_core.dir/Krpcprovider.cc.o"
 },
 {
-  "directory": "/home/liule/linux代码/Krpc-main/build/src",
-  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux代码/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/ServiceDiscovery.cc.o -c /home/liule/linux代码/Krpc-main/src/ServiceDiscovery.cc",
-  "file": "/home/liule/linux代码/Krpc-main/src/ServiceDiscovery.cc",
+  "directory": "/home/liule/linux_code/Krpc-main/build/src",
+  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux_code/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/ServiceDiscovery.cc.o -c /home/liule/linux_code/Krpc-main/src/ServiceDiscovery.cc",
+  "file": "/home/liule/linux_code/Krpc-main/src/ServiceDiscovery.cc",
   "output": "src/CMakeFiles/krpc_core.dir/ServiceDiscovery.cc.o"
 },
 {
-  "directory": "/home/liule/linux代码/Krpc-main/build/src",
-  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux代码/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/zookeeperutil.cc.o -c /home/liule/linux代码/Krpc-main/src/zookeeperutil.cc",
-  "file": "/home/liule/linux代码/Krpc-main/src/zookeeperutil.cc",
+  "directory": "/home/liule/linux_code/Krpc-main/build/src",
+  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux_code/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/krpc_core.dir/zookeeperutil.cc.o -c /home/liule/linux_code/Krpc-main/src/zookeeperutil.cc",
+  "file": "/home/liule/linux_code/Krpc-main/src/zookeeperutil.cc",
   "output": "src/CMakeFiles/krpc_core.dir/zookeeperutil.cc.o"
 },
 {
-  "directory": "/home/liule/linux代码/Krpc-main/build/example/callee",
-  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux代码/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/server.dir/Kserver.cc.o -c /home/liule/linux代码/Krpc-main/example/callee/Kserver.cc",
-  "file": "/home/liule/linux代码/Krpc-main/example/callee/Kserver.cc",
+  "directory": "/home/liule/linux_code/Krpc-main/build/example/callee",
+  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux_code/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/server.dir/Kserver.cc.o -c /home/liule/linux_code/Krpc-main/example/callee/Kserver.cc",
+  "file": "/home/liule/linux_code/Krpc-main/example/callee/Kserver.cc",
   "output": "example/callee/CMakeFiles/server.dir/Kserver.cc.o"
 },
 {
-  "directory": "/home/liule/linux代码/Krpc-main/build/example/callee",
-  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux代码/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/server.dir/__/user.pb.cc.o -c /home/liule/linux代码/Krpc-main/example/user.pb.cc",
-  "file": "/home/liule/linux代码/Krpc-main/example/user.pb.cc",
+  "directory": "/home/liule/linux_code/Krpc-main/build/example/callee",
+  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux_code/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/server.dir/__/user.pb.cc.o -c /home/liule/linux_code/Krpc-main/example/user.pb.cc",
+  "file": "/home/liule/linux_code/Krpc-main/example/user.pb.cc",
   "output": "example/callee/CMakeFiles/server.dir/__/user.pb.cc.o"
 },
 {
-  "directory": "/home/liule/linux代码/Krpc-main/build/example/caller",
-  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux代码/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/client.dir/Kclient.cc.o -c /home/liule/linux代码/Krpc-main/example/caller/Kclient.cc",
-  "file": "/home/liule/linux代码/Krpc-main/example/caller/Kclient.cc",
+  "directory": "/home/liule/linux_code/Krpc-main/build/example/caller",
+  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux_code/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/client.dir/Kclient.cc.o -c /home/liule/linux_code/Krpc-main/example/caller/Kclient.cc",
+  "file": "/home/liule/linux_code/Krpc-main/example/caller/Kclient.cc",
   "output": "example/caller/CMakeFiles/client.dir/Kclient.cc.o"
 },
 {
-  "directory": "/home/liule/linux代码/Krpc-main/build/example/caller",
-  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux代码/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/client.dir/__/user.pb.cc.o -c /home/liule/linux代码/Krpc-main/example/user.pb.cc",
-  "file": "/home/liule/linux代码/Krpc-main/example/user.pb.cc",
+  "directory": "/home/liule/linux_code/Krpc-main/build/example/caller",
+  "command": "/usr/bin/g++ -DTHREADED -I/home/liule/linux_code/Krpc-main/src/include -g -std=gnu++14 -faligned-new -std=c++14 -Wall -o CMakeFiles/client.dir/__/user.pb.cc.o -c /home/liule/linux_code/Krpc-main/example/user.pb.cc",
+  "file": "/home/liule/linux_code/Krpc-main/example/user.pb.cc",
   "output": "example/caller/CMakeFiles/client.dir/__/user.pb.cc.o"
 }
 ]

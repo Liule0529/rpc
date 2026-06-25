@@ -1,8 +1,8 @@
 src/CMakeFiles/krpc_core.dir/ServiceDiscovery.cc.o: \
- /home/liule/linux代码/Krpc-main/src/ServiceDiscovery.cc \
+ /home/liule/linux_code/Krpc-main/src/ServiceDiscovery.cc \
  /usr/include/stdc-predef.h \
- /home/liule/linux代码/Krpc-main/src/include/ServiceDiscovery.h \
- /home/liule/linux代码/Krpc-main/src/include/zookeeperutil.h \
+ /home/liule/linux_code/Krpc-main/src/include/ServiceDiscovery.h \
+ /home/liule/linux_code/Krpc-main/src/include/zookeeperutil.h \
  /usr/include/semaphore.h /usr/include/features.h \
  /usr/include/features-time64.h \
  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
@@ -142,7 +142,7 @@ src/CMakeFiles/krpc_core.dir/ServiceDiscovery.cc.o: \
  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
  /usr/include/c++/13/bits/charconv.h \
  /usr/include/c++/13/bits/basic_string.tcc \
- /home/liule/linux代码/Krpc-main/src/include/ConsistentHash.h \
+ /home/liule/linux_code/Krpc-main/src/include/ConsistentHash.h \
  /usr/include/c++/13/unordered_map \
  /usr/include/c++/13/bits/unordered_map.h \
  /usr/include/c++/13/bits/hashtable.h \
@@ -209,7 +209,7 @@ src/CMakeFiles/krpc_core.dir/ServiceDiscovery.cc.o: \
  /usr/include/c++/13/backward/auto_ptr.h \
  /usr/include/c++/13/unordered_set \
  /usr/include/c++/13/bits/unordered_set.h \
- /home/liule/linux代码/Krpc-main/src/include/KrpcLogger.h \
+ /home/liule/linux_code/Krpc-main/src/include/KrpcLogger.h \
  /usr/include/glog/logging.h /usr/include/c++/13/chrono \
  /usr/include/c++/13/cstddef /usr/include/c++/13/cstring \
  /usr/include/string.h /usr/include/strings.h /usr/include/c++/13/ostream \

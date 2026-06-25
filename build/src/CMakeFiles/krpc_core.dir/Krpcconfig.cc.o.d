@@ -1,7 +1,7 @@
 src/CMakeFiles/krpc_core.dir/Krpcconfig.cc.o: \
- /home/liule/linux代码/Krpc-main/src/Krpcconfig.cc \
+ /home/liule/linux_code/Krpc-main/src/Krpcconfig.cc \
  /usr/include/stdc-predef.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpcconfig.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpcconfig.h \
  /usr/include/c++/13/unordered_map \
  /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \

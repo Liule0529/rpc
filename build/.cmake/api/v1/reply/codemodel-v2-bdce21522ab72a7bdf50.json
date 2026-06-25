@@ -107,21 +107,21 @@
 				{
 					"directoryIndex" : 4,
 					"id" : "client::@c2a3416f73e845390d82",
-					"jsonFile" : "target-client-Debug-8a9c603309f98ddd9123.json",
+					"jsonFile" : "target-client-Debug-4d68f5b6936ba445933b.json",
 					"name" : "client",
 					"projectIndex" : 0
 				},
 				{
 					"directoryIndex" : 1,
 					"id" : "krpc_core::@145eef247bfb46b6828c",
-					"jsonFile" : "target-krpc_core-Debug-ce6916e33cb9438fd5eb.json",
+					"jsonFile" : "target-krpc_core-Debug-261639bd7039ce4cf0b3.json",
 					"name" : "krpc_core",
 					"projectIndex" : 0
 				},
 				{
 					"directoryIndex" : 3,
 					"id" : "server::@493cd8b262c97a98b12b",
-					"jsonFile" : "target-server-Debug-4a502c69476e032f9cd9.json",
+					"jsonFile" : "target-server-Debug-429e32f7b3b5e1dac600.json",
 					"name" : "server",
 					"projectIndex" : 0
 				}
@@ -131,8 +131,8 @@
 	"kind" : "codemodel",
 	"paths" : 
 	{
-		"build" : "/home/liule/linux\u4ee3\u7801/Krpc-main/build",
-		"source" : "/home/liule/linux\u4ee3\u7801/Krpc-main"
+		"build" : "/home/liule/linux_code/Krpc-main/build",
+		"source" : "/home/liule/linux_code/Krpc-main"
 	},
 	"version" : 
 	{

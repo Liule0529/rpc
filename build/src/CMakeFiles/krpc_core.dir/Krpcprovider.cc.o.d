@@ -1,7 +1,7 @@
 src/CMakeFiles/krpc_core.dir/Krpcprovider.cc.o: \
- /home/liule/linux代码/Krpc-main/src/Krpcprovider.cc \
+ /home/liule/linux_code/Krpc-main/src/Krpcprovider.cc \
  /usr/include/stdc-predef.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpcprovider.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpcprovider.h \
  /usr/include/google/protobuf/service.h /usr/include/c++/13/string \
  /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
@@ -197,7 +197,7 @@ src/CMakeFiles/krpc_core.dir/Krpcprovider.cc.o: \
  /usr/include/c++/13/bits/enable_special_members.h \
  /usr/include/c++/13/unordered_set \
  /usr/include/c++/13/bits/unordered_set.h \
- /home/liule/linux代码/Krpc-main/src/include/zookeeperutil.h \
+ /home/liule/linux_code/Krpc-main/src/include/zookeeperutil.h \
  /usr/include/semaphore.h /usr/include/x86_64-linux-gnu/bits/semaphore.h \
  /usr/include/zookeeper/zookeeper.h \
  /usr/include/x86_64-linux-gnu/sys/socket.h \
@@ -315,11 +315,11 @@ src/CMakeFiles/krpc_core.dir/Krpcprovider.cc.o: \
  /usr/include/c++/13/bits/unique_lock.h \
  /usr/include/google/protobuf/stubs/once.h \
  /usr/include/google/protobuf/port.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpcapplication.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpcconfig.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpcchannel.h \
- /home/liule/linux代码/Krpc-main/src/include/ServiceDiscovery.h \
- /home/liule/linux代码/Krpc-main/src/include/ConsistentHash.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpcapplication.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpcconfig.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpcchannel.h \
+ /home/liule/linux_code/Krpc-main/src/include/ServiceDiscovery.h \
+ /home/liule/linux_code/Krpc-main/src/include/ConsistentHash.h \
  /usr/include/c++/13/shared_mutex /usr/include/c++/13/thread \
  /usr/include/c++/13/bits/std_thread.h \
  /usr/include/c++/13/bits/this_thread_sleep.h /usr/include/c++/13/cmath \
@@ -332,8 +332,8 @@ src/CMakeFiles/krpc_core.dir/Krpcprovider.cc.o: \
  /usr/include/x86_64-linux-gnu/bits/mathcalls.h \
  /usr/include/x86_64-linux-gnu/bits/mathcalls-narrow.h \
  /usr/include/x86_64-linux-gnu/bits/iscanonical.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpccontroller.h \
- /home/liule/linux代码/Krpc-main/src/include/Krpcheader.pb.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpccontroller.h \
+ /home/liule/linux_code/Krpc-main/src/include/Krpcheader.pb.h \
  /usr/include/google/protobuf/io/coded_stream.h \
  /usr/include/c++/13/climits \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/limits.h \
@@ -374,7 +374,7 @@ src/CMakeFiles/krpc_core.dir/Krpcprovider.cc.o: \
  /usr/include/google/protobuf/map.h \
  /usr/include/google/protobuf/map_type_handler.h \
  /usr/include/google/protobuf/extension_set.h /usr/include/c++/13/cassert \
- /home/liule/linux代码/Krpc-main/src/include/KrpcLogger.h \
+ /home/liule/linux_code/Krpc-main/src/include/KrpcLogger.h \
  /usr/include/glog/logging.h /usr/include/c++/13/chrono \
  /usr/include/c++/13/sstream /usr/include/c++/13/bits/sstream.tcc \
  /usr/include/glog/platform.h /usr/include/glog/export.h \

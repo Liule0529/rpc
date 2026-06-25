@@ -197,8 +197,8 @@
 	"kind" : "cmakeFiles",
 	"paths" : 
 	{
-		"build" : "/home/liule/linux\u4ee3\u7801/Krpc-main/build",
-		"source" : "/home/liule/linux\u4ee3\u7801/Krpc-main"
+		"build" : "/home/liule/linux_code/Krpc-main/build",
+		"source" : "/home/liule/linux_code/Krpc-main"
 	},
 	"version" : 
 	{

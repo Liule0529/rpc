@@ -1,4 +1,4 @@
-# Install script for directory: /home/liule/linux代码/Krpc-main/src
+# Install script for directory: /home/liule/linux_code/Krpc-main/src
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)

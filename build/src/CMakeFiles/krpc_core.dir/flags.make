@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/g++
 CXX_DEFINES = -DTHREADED
 
-CXX_INCLUDES = -I/home/liule/linux代码/Krpc-main/src/include
+CXX_INCLUDES = -I/home/liule/linux_code/Krpc-main/src/include
 
 CXX_FLAGS = -g -std=gnu++14 -faligned-new -std=c++14 -Wall
 
